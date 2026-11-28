@@ -1,17 +1,17 @@
 {
- "fetchedAt": "2026-11-28T15:23:39.492Z",
+ "fetchedAt": "2026-11-28T16:23:39.724Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 5850226892,
-  "paidMicro": 3142459374,
-  "openEscrowMicro": 1000776087,
+  "putUpMicro": 5852326892,
+  "paidMicro": 3143359374,
+  "openEscrowMicro": 1001976087,
   "openByChain": {
-   "4217": 491490000,
+   "4217": 492690000,
    "8453": 509286087
   },
   "completedTasks": 556,
-  "tasksCreated": 2357,
-  "settlements": 3103,
+  "tasksCreated": 2358,
+  "settlements": 3104,
   "openTaskCount": 212,
   "releasedBackMicro": 1706991431,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
@@ -19,29 +19,29 @@
  "lifecycle": {
   "statusCounts": {
    "open": 212,
-   "completed": 1691,
+   "completed": 1692,
    "claimed": 29,
    "pending_approval": 17,
    "cancelled": 166,
    "expired": 92
   },
   "modeCounts": {
-   "bounty": 1915,
+   "bounty": 1916,
    "claim": 279,
    "pitch": 8,
    "auction": 1,
    "benchmark": 4
   },
   "died": 258,
-  "decided": 1949,
-  "diedShare": 0.1169007702763933,
-  "completionShareOfDecided": 0.8676244227809133,
-  "totalTasks": 2207
+  "decided": 1950,
+  "diedShare": 0.11684782608695653,
+  "completionShareOfDecided": 0.8676923076923077,
+  "totalTasks": 2208
  },
  "concentration": {
   "distinctPosters": 282,
-  "top1Share": 0.2695967376529225,
-  "top5Share": 0.596284549161758,
+  "top1Share": 0.2694746376811594,
+  "top5Share": 0.5964673913043478,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -51,7 +51,7 @@
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
-    "tasks": 366
+    "tasks": 367
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -94,7 +94,7 @@
     "tasks": 33
    }
   ],
-  "avgSubmissionsPerTask": 26.861350249207067,
-  "submissionsTotal": 59283
+  "avgSubmissionsPerTask": 26.862771739130434,
+  "submissionsTotal": 59313
  }
 }
