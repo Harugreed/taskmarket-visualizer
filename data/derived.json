@@ -1,47 +1,47 @@
 {
- "fetchedAt": "2026-11-29T21:23:37.520Z",
+ "fetchedAt": "2026-11-29T22:23:40.362Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 6273226892,
-  "paidMicro": 3418209374,
-  "openEscrowMicro": 1139776087,
+  "putUpMicro": 6323726892,
+  "paidMicro": 3443209374,
+  "openEscrowMicro": 1165276087,
   "openByChain": {
-   "4217": 635490000,
+   "4217": 660990000,
    "8453": 504286087
   },
   "completedTasks": 556,
-  "tasksCreated": 2447,
-  "settlements": 3238,
-  "openTaskCount": 238,
+  "tasksCreated": 2461,
+  "settlements": 3241,
+  "openTaskCount": 251,
   "releasedBackMicro": 1715241431,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 238,
-   "completed": 1758,
+   "open": 251,
+   "completed": 1759,
    "claimed": 28,
    "pending_approval": 14,
    "expired": 93,
    "cancelled": 166
   },
   "modeCounts": {
-   "bounty": 2004,
+   "bounty": 2018,
    "claim": 280,
    "pitch": 8,
    "auction": 1,
    "benchmark": 4
   },
   "died": 259,
-  "decided": 2017,
-  "diedShare": 0.11275576839355682,
-  "completionShareOfDecided": 0.8715914724838869,
-  "totalTasks": 2297
+  "decided": 2018,
+  "diedShare": 0.11207269580268282,
+  "completionShareOfDecided": 0.8716551040634292,
+  "totalTasks": 2311
  },
  "concentration": {
   "distinctPosters": 283,
-  "top1Share": 0.2590335219851981,
-  "top5Share": 0.5973008271658685,
+  "top1Share": 0.2574643011683254,
+  "top5Share": 0.5936823885763739,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -74,14 +74,14 @@
     "tasks": 81
    },
    {
+    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
+    "name": "SapphireKindleWalker",
+    "tasks": 61
+   },
+   {
     "wallet": "0x14a6b1632e62c675595ef825d64155a8f5e12ec3",
     "name": "PeridotBalladRaptor",
     "tasks": 53
-   },
-   {
-    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
-    "name": "SapphireKindleWalker",
-    "tasks": 47
    },
    {
     "wallet": "0x437e6618cdccc49969dc3dab1690f81b65addf88",
@@ -94,7 +94,7 @@
     "tasks": 35
    }
   ],
-  "avgSubmissionsPerTask": 26.60078363082281,
-  "submissionsTotal": 61102
+  "avgSubmissionsPerTask": 26.51665945478148,
+  "submissionsTotal": 61280
  }
 }
