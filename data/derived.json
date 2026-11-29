@@ -1,47 +1,47 @@
 {
- "fetchedAt": "2026-11-29T16:24:28.039Z",
+ "fetchedAt": "2026-11-29T17:23:43.592Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 6072726892,
-  "paidMicro": 3345209374,
-  "openEscrowMicro": 1012276087,
+  "putUpMicro": 6122726892,
+  "paidMicro": 3352709374,
+  "openEscrowMicro": 1054776087,
   "openByChain": {
-   "4217": 507990000,
+   "4217": 550490000,
    "8453": 504286087
   },
   "completedTasks": 556,
-  "tasksCreated": 2399,
-  "settlements": 3209,
-  "openTaskCount": 219,
+  "tasksCreated": 2411,
+  "settlements": 3213,
+  "openTaskCount": 227,
   "releasedBackMicro": 1715241431,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 227,
+   "completed": 1733,
    "claimed": 28,
-   "open": 219,
-   "completed": 1729,
    "pending_approval": 14,
    "expired": 93,
    "cancelled": 166
   },
   "modeCounts": {
+   "bounty": 1968,
    "claim": 280,
-   "bounty": 1956,
    "pitch": 8,
    "auction": 1,
    "benchmark": 4
   },
   "died": 259,
-  "decided": 1988,
-  "diedShare": 0.1151622943530458,
-  "completionShareOfDecided": 0.8697183098591549,
-  "totalTasks": 2249
+  "decided": 1992,
+  "diedShare": 0.11455108359133127,
+  "completionShareOfDecided": 0.8699799196787149,
+  "totalTasks": 2261
  },
  "concentration": {
   "distinctPosters": 283,
-  "top1Share": 0.2645620275678079,
-  "top5Share": 0.5967096487327701,
+  "top1Share": 0.2631578947368421,
+  "top5Share": 0.5975232198142415,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -51,7 +51,7 @@
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
-    "tasks": 392
+    "tasks": 401
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -89,12 +89,12 @@
     "tasks": 35
    },
    {
-    "wallet": "0xcad227d6d7e60bf7b207886819972ff506b5feed",
-    "name": "ScarletNebulaKnight",
+    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
+    "name": "SapphireKindleWalker",
     "tasks": 33
    }
   ],
-  "avgSubmissionsPerTask": 26.821253890618053,
-  "submissionsTotal": 60321
+  "avgSubmissionsPerTask": 26.762936753648827,
+  "submissionsTotal": 60511
  }
 }
