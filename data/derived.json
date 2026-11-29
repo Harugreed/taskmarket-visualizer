@@ -1,24 +1,24 @@
 {
- "fetchedAt": "2026-11-29T20:23:36.916Z",
+ "fetchedAt": "2026-11-29T21:23:37.520Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 6183726892,
+  "putUpMicro": 6273226892,
   "paidMicro": 3418209374,
-  "openEscrowMicro": 1050276087,
+  "openEscrowMicro": 1139776087,
   "openByChain": {
-   "4217": 545990000,
+   "4217": 635490000,
    "8453": 504286087
   },
   "completedTasks": 556,
-  "tasksCreated": 2433,
+  "tasksCreated": 2447,
   "settlements": 3238,
-  "openTaskCount": 224,
+  "openTaskCount": 238,
   "releasedBackMicro": 1715241431,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 224,
+   "open": 238,
    "completed": 1758,
    "claimed": 28,
    "pending_approval": 14,
@@ -26,7 +26,7 @@
    "cancelled": 166
   },
   "modeCounts": {
-   "bounty": 1990,
+   "bounty": 2004,
    "claim": 280,
    "pitch": 8,
    "auction": 1,
@@ -34,14 +34,14 @@
   },
   "died": 259,
   "decided": 2017,
-  "diedShare": 0.11344721857205431,
+  "diedShare": 0.11275576839355682,
   "completionShareOfDecided": 0.8715914724838869,
-  "totalTasks": 2283
+  "totalTasks": 2297
  },
  "concentration": {
   "distinctPosters": 283,
-  "top1Share": 0.2606219886114761,
-  "top5Share": 0.600963644327639,
+  "top1Share": 0.2590335219851981,
+  "top5Share": 0.5973008271658685,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -79,6 +79,11 @@
     "tasks": 53
    },
    {
+    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
+    "name": "SapphireKindleWalker",
+    "tasks": 47
+   },
+   {
     "wallet": "0x437e6618cdccc49969dc3dab1690f81b65addf88",
     "name": "PhantomSurgeRoot",
     "tasks": 40
@@ -87,14 +92,9 @@
     "wallet": "0xe5961a7741d651523e03e65037245a5114811a8f",
     "name": "HollowPulseDrifter",
     "tasks": 35
-   },
-   {
-    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
-    "name": "SapphireKindleWalker",
-    "tasks": 33
    }
   ],
-  "avgSubmissionsPerTask": 26.721419185282524,
-  "submissionsTotal": 61005
+  "avgSubmissionsPerTask": 26.60078363082281,
+  "submissionsTotal": 61102
  }
 }
