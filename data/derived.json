@@ -1,47 +1,47 @@
 {
- "fetchedAt": "2026-11-29T18:23:42.108Z",
+ "fetchedAt": "2026-11-29T19:23:37.662Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 6149226892,
-  "paidMicro": 3368709374,
-  "openEscrowMicro": 1065276087,
+  "putUpMicro": 6162726892,
+  "paidMicro": 3394709374,
+  "openEscrowMicro": 1052776087,
   "openByChain": {
-   "4217": 560990000,
+   "4217": 548490000,
    "8453": 504286087
   },
   "completedTasks": 556,
-  "tasksCreated": 2423,
-  "settlements": 3220,
-  "openTaskCount": 232,
+  "tasksCreated": 2428,
+  "settlements": 3230,
+  "openTaskCount": 227,
   "releasedBackMicro": 1715241431,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 232,
-   "completed": 1740,
+   "open": 227,
+   "completed": 1750,
    "claimed": 28,
    "pending_approval": 14,
    "expired": 93,
    "cancelled": 166
   },
   "modeCounts": {
-   "bounty": 1980,
+   "bounty": 1985,
    "claim": 280,
    "pitch": 8,
    "auction": 1,
    "benchmark": 4
   },
   "died": 259,
-  "decided": 1999,
-  "diedShare": 0.1139463264408271,
-  "completionShareOfDecided": 0.8704352176088044,
-  "totalTasks": 2273
+  "decided": 2009,
+  "diedShare": 0.11369622475856014,
+  "completionShareOfDecided": 0.8710801393728222,
+  "totalTasks": 2278
  },
  "concentration": {
   "distinctPosters": 283,
-  "top1Share": 0.26176858776946765,
-  "top5Share": 0.5996480422349318,
+  "top1Share": 0.26119402985074625,
+  "top5Share": 0.6005267778753293,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -51,7 +51,7 @@
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
-    "tasks": 413
+    "tasks": 418
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -94,7 +94,7 @@
     "tasks": 33
    }
   ],
-  "avgSubmissionsPerTask": 26.711834579850418,
-  "submissionsTotal": 60716
+  "avgSubmissionsPerTask": 26.71817383669886,
+  "submissionsTotal": 60864
  }
 }
