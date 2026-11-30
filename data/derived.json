@@ -1,24 +1,24 @@
 {
- "fetchedAt": "2026-11-30T21:23:36.638Z",
+ "fetchedAt": "2026-11-30T22:23:37.454Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 6703176892,
+  "putUpMicro": 6718176892,
   "paidMicro": 3562209374,
-  "openEscrowMicro": 1420726087,
+  "openEscrowMicro": 1435726087,
   "openByChain": {
-   "4217": 906440000,
+   "4217": 921440000,
    "8453": 514286087
   },
   "completedTasks": 556,
-  "tasksCreated": 2510,
+  "tasksCreated": 2511,
   "settlements": 3266,
-  "openTaskCount": 279,
+  "openTaskCount": 280,
   "releasedBackMicro": 1720241431,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 279,
+   "open": 280,
    "cancelled": 167,
    "completed": 1780,
    "claimed": 28,
@@ -26,7 +26,7 @@
    "expired": 93
   },
   "modeCounts": {
-   "bounty": 2066,
+   "bounty": 2067,
    "claim": 280,
    "pitch": 8,
    "auction": 1,
@@ -34,14 +34,14 @@
   },
   "died": 260,
   "decided": 2040,
-  "diedShare": 0.11016949152542373,
+  "diedShare": 0.11012282930961458,
   "completionShareOfDecided": 0.8725490196078431,
-  "totalTasks": 2360
+  "totalTasks": 2361
  },
  "concentration": {
   "distinctPosters": 285,
-  "top1Share": 0.2521186440677966,
-  "top5Share": 0.5923728813559322,
+  "top1Share": 0.25201185938161796,
+  "top5Share": 0.5921219822109276,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -76,7 +76,7 @@
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
     "name": "SapphireKindleWalker",
-    "tasks": 64
+    "tasks": 65
    },
    {
     "wallet": "0x14a6b1632e62c675595ef825d64155a8f5e12ec3",
@@ -94,7 +94,7 @@
     "tasks": 35
    }
   ],
-  "avgSubmissionsPerTask": 26.95,
-  "submissionsTotal": 63602
+  "avgSubmissionsPerTask": 26.96526895383312,
+  "submissionsTotal": 63665
  }
 }
