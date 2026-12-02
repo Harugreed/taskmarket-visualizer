@@ -1,52 +1,52 @@
 {
- "fetchedAt": "2026-12-02T17:23:36.908Z",
+ "fetchedAt": "2026-12-02T18:23:36.270Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7053466892,
-  "paidMicro": 4034848624,
-  "openEscrowMicro": 1298886087,
+  "putUpMicro": 7101066892,
+  "paidMicro": 4094448624,
+  "openEscrowMicro": 1286886087,
   "openByChain": {
-   "4217": 791850000,
+   "4217": 779850000,
    "8453": 507036087
   },
   "completedTasks": 565,
-  "tasksCreated": 2625,
-  "settlements": 3432,
-  "openTaskCount": 305,
+  "tasksCreated": 2631,
+  "settlements": 3439,
+  "openTaskCount": 306,
   "releasedBackMicro": 1719732181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 305,
-   "completed": 1872,
+   "open": 306,
+   "completed": 1877,
    "cancelled": 167,
    "claimed": 27,
    "pending_approval": 9,
    "expired": 95
   },
   "modeCounts": {
-   "bounty": 2181,
+   "bounty": 2187,
    "claim": 280,
    "pitch": 8,
    "auction": 1,
    "benchmark": 5
   },
   "died": 262,
-  "decided": 2134,
-  "diedShare": 0.10585858585858586,
-  "completionShareOfDecided": 0.8772258669165885,
-  "totalTasks": 2475
+  "decided": 2139,
+  "diedShare": 0.10560257960499798,
+  "completionShareOfDecided": 0.8775128564749883,
+  "totalTasks": 2481
  },
  "concentration": {
   "distinctPosters": 288,
-  "top1Share": 0.2408080808080808,
-  "top5Share": 0.5684848484848485,
+  "top1Share": 0.24143490528012898,
+  "top5Share": 0.5683192261185006,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 596
+    "tasks": 599
    },
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
@@ -76,7 +76,7 @@
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
     "name": "SapphireKindleWalker",
-    "tasks": 83
+    "tasks": 85
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -89,12 +89,12 @@
     "tasks": 53
    },
    {
-    "wallet": "0x437e6618cdccc49969dc3dab1690f81b65addf88",
-    "name": "PhantomSurgeRoot",
+    "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
+    "name": "FeralReefWire",
     "tasks": 42
    }
   ],
-  "avgSubmissionsPerTask": 27.60969696969697,
-  "submissionsTotal": 68334
+  "avgSubmissionsPerTask": 27.586054010479646,
+  "submissionsTotal": 68441
  }
 }
