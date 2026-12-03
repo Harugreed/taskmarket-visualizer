@@ -1,17 +1,17 @@
 {
- "fetchedAt": "2026-12-03T08:23:53.018Z",
+ "fetchedAt": "2026-12-03T09:23:36.656Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7304426892,
-  "paidMicro": 4291498624,
-  "openEscrowMicro": 1293196087,
+  "putUpMicro": 7307226892,
+  "paidMicro": 4294748624,
+  "openEscrowMicro": 1292746087,
   "openByChain": {
-   "4217": 780160000,
-   "8453": 513036087
+   "4217": 780710000,
+   "8453": 512036087
   },
   "completedTasks": 565,
-  "tasksCreated": 2954,
-  "settlements": 3543,
+  "tasksCreated": 2958,
+  "settlements": 3578,
   "openTaskCount": 545,
   "releasedBackMicro": 1719732181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
@@ -19,29 +19,29 @@
  "lifecycle": {
   "statusCounts": {
    "open": 545,
-   "completed": 1961,
+   "completed": 1965,
    "cancelled": 167,
    "claimed": 27,
    "pending_approval": 9,
    "expired": 95
   },
   "modeCounts": {
-   "bounty": 2509,
+   "bounty": 2513,
    "benchmark": 6,
    "claim": 280,
    "pitch": 8,
    "auction": 1
   },
   "died": 262,
-  "decided": 2223,
-  "diedShare": 0.09343794579172611,
-  "completionShareOfDecided": 0.8821412505623032,
-  "totalTasks": 2804
+  "decided": 2227,
+  "diedShare": 0.0933048433048433,
+  "completionShareOfDecided": 0.8823529411764706,
+  "totalTasks": 2808
  },
  "concentration": {
   "distinctPosters": 289,
-  "top1Share": 0.21576319543509273,
-  "top5Share": 0.5816690442225392,
+  "top1Share": 0.21545584045584046,
+  "top5Share": 0.5808404558404558,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -79,14 +79,14 @@
     "tasks": 92
    },
    {
-    "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
-    "name": "LunarCoilCrystal",
+    "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
+    "name": "FeralReefWire",
     "tasks": 90
    },
    {
-    "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
-    "name": "FeralReefWire",
-    "tasks": 86
+    "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
+    "name": "LunarCoilCrystal",
+    "tasks": 90
    },
    {
     "wallet": "0x14a6b1632e62c675595ef825d64155a8f5e12ec3",
@@ -94,7 +94,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 25.950784593437945,
-  "submissionsTotal": 72766
+  "avgSubmissionsPerTask": 26.023504273504273,
+  "submissionsTotal": 73074
  }
 }
