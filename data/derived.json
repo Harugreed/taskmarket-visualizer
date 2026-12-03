@@ -1,47 +1,47 @@
 {
- "fetchedAt": "2026-12-03T16:23:36.617Z",
+ "fetchedAt": "2026-12-03T17:23:37.701Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7308226892,
+  "putUpMicro": 7309786892,
   "paidMicro": 4297548624,
-  "openEscrowMicro": 1290946087,
+  "openEscrowMicro": 1291006087,
   "openByChain": {
-   "4217": 777910000,
+   "4217": 777970000,
    "8453": 513036087
   },
   "completedTasks": 565,
-  "tasksCreated": 2959,
+  "tasksCreated": 2965,
   "settlements": 3582,
-  "openTaskCount": 542,
-  "releasedBackMicro": 1719732181,
+  "openTaskCount": 545,
+  "releasedBackMicro": 1721232181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 545,
+   "claimed": 30,
    "completed": 1969,
-   "open": 542,
    "cancelled": 167,
-   "claimed": 27,
    "pending_approval": 9,
    "expired": 95
   },
   "modeCounts": {
-   "bounty": 2514,
+   "bounty": 2517,
+   "claim": 283,
    "benchmark": 6,
-   "claim": 280,
    "pitch": 8,
    "auction": 1
   },
   "died": 262,
   "decided": 2231,
-  "diedShare": 0.09327162691349235,
+  "diedShare": 0.09307282415630551,
   "completionShareOfDecided": 0.8825638727028239,
-  "totalTasks": 2809
+  "totalTasks": 2815
  },
  "concentration": {
-  "distinctPosters": 289,
-  "top1Share": 0.21537913848344606,
-  "top5Share": 0.5806336774652902,
+  "distinctPosters": 290,
+  "top1Share": 0.21492007104795738,
+  "top5Share": 0.580461811722913,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -56,7 +56,7 @@
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
     "name": "MoltenSparkleVault",
-    "tasks": 261
+    "tasks": 264
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -94,7 +94,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 26.36489854040584,
-  "submissionsTotal": 74059
+  "avgSubmissionsPerTask": 26.352753108348136,
+  "submissionsTotal": 74183
  }
 }
