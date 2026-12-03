@@ -1,32 +1,32 @@
 {
- "fetchedAt": "2026-12-03T00:23:39.995Z",
+ "fetchedAt": "2026-12-03T01:23:40.140Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7231476892,
+  "putUpMicro": 7236376892,
   "paidMicro": 4256898624,
-  "openEscrowMicro": 1254846087,
+  "openEscrowMicro": 1259746087,
   "openByChain": {
-   "4217": 742810000,
+   "4217": 747710000,
    "8453": 512036087
   },
   "completedTasks": 565,
-  "tasksCreated": 2819,
+  "tasksCreated": 2825,
   "settlements": 3513,
-  "openTaskCount": 437,
+  "openTaskCount": 443,
   "releasedBackMicro": 1719732181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 443,
    "completed": 1934,
-   "open": 437,
    "cancelled": 167,
    "claimed": 27,
    "pending_approval": 9,
    "expired": 95
   },
   "modeCounts": {
-   "bounty": 2374,
+   "bounty": 2380,
    "benchmark": 6,
    "claim": 280,
    "pitch": 8,
@@ -34,14 +34,14 @@
   },
   "died": 262,
   "decided": 2196,
-  "diedShare": 0.09816410640689396,
+  "diedShare": 0.09794392523364485,
   "completionShareOfDecided": 0.8806921675774135,
-  "totalTasks": 2669
+  "totalTasks": 2675
  },
  "concentration": {
   "distinctPosters": 288,
-  "top1Share": 0.2266766579243162,
-  "top5Share": 0.5732484076433121,
+  "top1Share": 0.2261682242990654,
+  "top5Share": 0.5719626168224299,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -86,7 +86,7 @@
    {
     "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
     "name": "FeralReefWire",
-    "tasks": 57
+    "tasks": 63
    },
    {
     "wallet": "0x14a6b1632e62c675595ef825d64155a8f5e12ec3",
@@ -94,7 +94,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 26.517422255526416,
-  "submissionsTotal": 70775
+  "avgSubmissionsPerTask": 26.524859813084113,
+  "submissionsTotal": 70954
  }
 }
