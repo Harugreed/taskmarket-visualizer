@@ -1,47 +1,47 @@
 {
- "fetchedAt": "2026-12-03T01:23:40.140Z",
+ "fetchedAt": "2026-12-03T02:23:36.275Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7236376892,
-  "paidMicro": 4256898624,
-  "openEscrowMicro": 1259746087,
+  "putUpMicro": 7238476892,
+  "paidMicro": 4261798624,
+  "openEscrowMicro": 1256946087,
   "openByChain": {
-   "4217": 747710000,
+   "4217": 744910000,
    "8453": 512036087
   },
   "completedTasks": 565,
-  "tasksCreated": 2825,
-  "settlements": 3513,
-  "openTaskCount": 443,
+  "tasksCreated": 2827,
+  "settlements": 3519,
+  "openTaskCount": 439,
   "releasedBackMicro": 1719732181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 443,
-   "completed": 1934,
+   "open": 439,
+   "completed": 1940,
    "cancelled": 167,
    "claimed": 27,
    "pending_approval": 9,
    "expired": 95
   },
   "modeCounts": {
-   "bounty": 2380,
+   "bounty": 2382,
    "benchmark": 6,
    "claim": 280,
    "pitch": 8,
    "auction": 1
   },
   "died": 262,
-  "decided": 2196,
-  "diedShare": 0.09794392523364485,
-  "completionShareOfDecided": 0.8806921675774135,
-  "totalTasks": 2675
+  "decided": 2202,
+  "diedShare": 0.09787075084049308,
+  "completionShareOfDecided": 0.8810172570390554,
+  "totalTasks": 2677
  },
  "concentration": {
-  "distinctPosters": 288,
-  "top1Share": 0.2261682242990654,
-  "top5Share": 0.5719626168224299,
+  "distinctPosters": 289,
+  "top1Share": 0.22599925289503175,
+  "top5Share": 0.5715353007097497,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -74,14 +74,14 @@
     "tasks": 108
    },
    {
-    "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
-    "name": "LunarCoilCrystal",
+    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
+    "name": "SapphireKindleWalker",
     "tasks": 90
    },
    {
-    "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
-    "name": "SapphireKindleWalker",
-    "tasks": 89
+    "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
+    "name": "LunarCoilCrystal",
+    "tasks": 90
    },
    {
     "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
@@ -94,7 +94,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 26.524859813084113,
-  "submissionsTotal": 70954
+  "avgSubmissionsPerTask": 26.607396339185655,
+  "submissionsTotal": 71228
  }
 }
