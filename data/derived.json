@@ -1,24 +1,24 @@
 {
- "fetchedAt": "2026-12-04T18:23:40.170Z",
- "seriesIdenticalAcrossChains": true,
+ "fetchedAt": "2026-12-04T19:23:41.931Z",
+ "seriesIdenticalAcrossChains": false,
  "moneyFlow": {
-  "putUpMicro": 7435736892,
+  "putUpMicro": 7436876892,
   "paidMicro": 4360558624,
-  "openEscrowMicro": 1350216087,
+  "openEscrowMicro": 1351336087,
   "openByChain": {
-   "4217": 837130000,
-   "8453": 513086087
+   "4217": 838150000,
+   "8453": 513186087
   },
   "completedTasks": 565,
-  "tasksCreated": 3284,
+  "tasksCreated": 3337,
   "settlements": 4207,
-  "openTaskCount": 722,
-  "releasedBackMicro": 1724962181,
+  "openTaskCount": 774,
+  "releasedBackMicro": 1724982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 722,
+   "open": 774,
    "review": 1,
    "claimed": 31,
    "completed": 2107,
@@ -27,7 +27,7 @@
    "pending_approval": 10
   },
   "modeCounts": {
-   "bounty": 2833,
+   "bounty": 2885,
    "claim": 286,
    "benchmark": 7,
    "pitch": 8,
@@ -35,14 +35,14 @@
   },
   "died": 264,
   "decided": 2371,
-  "diedShare": 0.08421052631578947,
+  "diedShare": 0.08283652337621587,
   "completionShareOfDecided": 0.888654576128216,
-  "totalTasks": 3135
+  "totalTasks": 3187
  },
  "concentration": {
   "distinctPosters": 291,
-  "top1Share": 0.19298245614035087,
-  "top5Share": 0.6133971291866028,
+  "top1Share": 0.18983369940382805,
+  "top5Share": 0.6193912770630687,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -50,14 +50,14 @@
     "tasks": 605
    },
    {
+    "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
+    "name": "MoltenSparkleVault",
+    "tasks": 480
+   },
+   {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
     "tasks": 459
-   },
-   {
-    "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
-    "name": "MoltenSparkleVault",
-    "tasks": 429
    },
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -95,7 +95,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 25.557894736842105,
-  "submissionsTotal": 80124
+  "avgSubmissionsPerTask": 25.278004392845936,
+  "submissionsTotal": 80561
  }
 }
