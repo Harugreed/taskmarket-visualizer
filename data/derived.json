@@ -1,47 +1,47 @@
 {
- "fetchedAt": "2026-12-04T03:23:35.782Z",
+ "fetchedAt": "2026-12-04T04:23:37.047Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7412336892,
-  "paidMicro": 4322698624,
-  "openEscrowMicro": 1367906087,
+  "putUpMicro": 7413136892,
+  "paidMicro": 4335998624,
+  "openEscrowMicro": 1355406087,
   "openByChain": {
-   "4217": 854870000,
+   "4217": 842370000,
    "8453": 513036087
   },
   "completedTasks": 565,
-  "tasksCreated": 3198,
-  "settlements": 3610,
-  "openTaskCount": 766,
+  "tasksCreated": 3199,
+  "settlements": 4111,
+  "openTaskCount": 716,
   "releasedBackMicro": 1721732181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 766,
+   "completed": 2031,
+   "open": 716,
    "expired": 96,
-   "completed": 1980,
    "claimed": 30,
    "cancelled": 167,
    "pending_approval": 9
   },
   "modeCounts": {
-   "bounty": 2748,
+   "bounty": 2749,
    "benchmark": 7,
    "claim": 284,
    "pitch": 8,
    "auction": 1
   },
   "died": 263,
-  "decided": 2243,
-  "diedShare": 0.08628608923884515,
-  "completionShareOfDecided": 0.8827463218903254,
-  "totalTasks": 3048
+  "decided": 2294,
+  "diedShare": 0.08625778943916038,
+  "completionShareOfDecided": 0.8853530950305144,
+  "totalTasks": 3049
  },
  "concentration": {
   "distinctPosters": 290,
-  "top1Share": 0.19849081364829396,
-  "top5Share": 0.6095800524934383,
+  "top1Share": 0.1984257133486389,
+  "top5Share": 0.6093801246310265,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -76,7 +76,7 @@
    {
     "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
     "name": "FeralReefWire",
-    "tasks": 97
+    "tasks": 98
    },
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
@@ -94,7 +94,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 25.41305774278215,
-  "submissionsTotal": 77459
+  "avgSubmissionsPerTask": 25.463758609380125,
+  "submissionsTotal": 77639
  }
 }
