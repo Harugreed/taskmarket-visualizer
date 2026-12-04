@@ -1,53 +1,53 @@
 {
- "fetchedAt": "2026-12-04T22:23:37.562Z",
+ "fetchedAt": "2026-12-04T23:23:38.272Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7453366892,
-  "paidMicro": 4386058624,
-  "openEscrowMicro": 1342326087,
+  "putUpMicro": 7461366892,
+  "paidMicro": 4409558624,
+  "openEscrowMicro": 1326826087,
   "openByChain": {
-   "4217": 828840000,
+   "4217": 813340000,
    "8453": 513486087
   },
   "completedTasks": 565,
-  "tasksCreated": 3391,
-  "settlements": 4230,
-  "openTaskCount": 824,
+  "tasksCreated": 3395,
+  "settlements": 4247,
+  "openTaskCount": 820,
   "releasedBackMicro": 1724982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 824,
+   "open": 820,
+   "completed": 2119,
    "review": 1,
    "claimed": 31,
-   "completed": 2111,
    "expired": 97,
    "cancelled": 167,
    "pending_approval": 10
   },
   "modeCounts": {
-   "bounty": 2939,
+   "bounty": 2943,
    "claim": 286,
    "benchmark": 7,
    "pitch": 8,
    "auction": 1
   },
   "died": 264,
-  "decided": 2375,
-  "diedShare": 0.08145634063560629,
-  "completionShareOfDecided": 0.8888421052631579,
-  "totalTasks": 3241
+  "decided": 2383,
+  "diedShare": 0.08135593220338982,
+  "completionShareOfDecided": 0.8892152748636173,
+  "totalTasks": 3245
  },
  "concentration": {
   "distinctPosters": 291,
-  "top1Share": 0.18883060783708733,
-  "top5Share": 0.621104597346498,
+  "top1Share": 0.18983050847457628,
+  "top5Share": 0.6215716486902928,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 612
+    "tasks": 616
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -95,7 +95,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 25.290959580376427,
-  "submissionsTotal": 81968
+  "avgSubmissionsPerTask": 25.32573189522342,
+  "submissionsTotal": 82182
  }
 }
