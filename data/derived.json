@@ -1,24 +1,24 @@
 {
- "fetchedAt": "2026-12-05T22:23:38.523Z",
+ "fetchedAt": "2026-12-05T23:23:37.355Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7715836893,
+  "putUpMicro": 7718636893,
   "paidMicro": 4460828624,
-  "openEscrowMicro": 1504026088,
+  "openEscrowMicro": 1506826088,
   "openByChain": {
-   "4217": 993540000,
+   "4217": 996340000,
    "8453": 510486088
   },
   "completedTasks": 566,
-  "tasksCreated": 4085,
+  "tasksCreated": 4092,
   "settlements": 4586,
-  "openTaskCount": 1390,
+  "openTaskCount": 1397,
   "releasedBackMicro": 1750982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1390,
+   "open": 1397,
    "review": 5,
    "claimed": 34,
    "completed": 2229,
@@ -28,7 +28,7 @@
    "cancelled": 167
   },
   "modeCounts": {
-   "bounty": 3622,
+   "bounty": 3629,
    "claim": 297,
    "benchmark": 7,
    "pitch": 8,
@@ -36,14 +36,14 @@
   },
   "died": 264,
   "decided": 2493,
-  "diedShare": 0.06709021601016518,
+  "diedShare": 0.0669710806697108,
   "completionShareOfDecided": 0.8941034897713598,
-  "totalTasks": 3935
+  "totalTasks": 3942
  },
  "concentration": {
   "distinctPosters": 303,
-  "top1Share": 0.23786531130876748,
-  "top5Share": 0.682592121982211,
+  "top1Share": 0.2374429223744292,
+  "top5Share": 0.6831557584982243,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -63,7 +63,7 @@
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
-    "tasks": 459
+    "tasks": 466
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -96,7 +96,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 23.238881829733163,
-  "submissionsTotal": 91445
+  "avgSubmissionsPerTask": 23.268391679350582,
+  "submissionsTotal": 91724
  }
 }
