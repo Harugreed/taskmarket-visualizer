@@ -1,49 +1,49 @@
 {
- "fetchedAt": "2026-12-05T09:23:36.133Z",
- "seriesIdenticalAcrossChains": false,
+ "fetchedAt": "2026-12-05T10:23:44.007Z",
+ "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7604236893,
+  "putUpMicro": 7605236893,
   "paidMicro": 4455828624,
-  "openEscrowMicro": 1411426088,
+  "openEscrowMicro": 1412426088,
   "openByChain": {
-   "4217": 899940000,
+   "4217": 900940000,
    "8453": 511486088
   },
   "completedTasks": 566,
-  "tasksCreated": 3780,
+  "tasksCreated": 3781,
   "settlements": 4544,
-  "openTaskCount": 1094,
+  "openTaskCount": 1095,
   "releasedBackMicro": 1736982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 1095,
    "appealing": 1,
-   "open": 1094,
    "review": 3,
    "claimed": 31,
-   "completed": 2226,
+   "completed": 2225,
    "pending_approval": 11,
    "expired": 97,
    "cancelled": 167
   },
   "modeCounts": {
-   "claim": 290,
    "bounty": 3324,
+   "claim": 290,
    "benchmark": 7,
    "pitch": 8,
    "auction": 1
   },
   "died": 264,
-  "decided": 2490,
+  "decided": 2489,
   "diedShare": 0.07272727272727272,
-  "completionShareOfDecided": 0.8939759036144578,
+  "completionShareOfDecided": 0.8939333065488148,
   "totalTasks": 3630
  },
  "concentration": {
-  "distinctPosters": 296,
+  "distinctPosters": 297,
   "top1Share": 0.1768595041322314,
-  "top5Share": 0.6589531680440771,
+  "top5Share": 0.6586776859504132,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -53,7 +53,7 @@
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 622
+    "tasks": 621
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -96,7 +96,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 24.106611570247935,
-  "submissionsTotal": 87507
+  "avgSubmissionsPerTask": 24.139118457300274,
+  "submissionsTotal": 87625
  }
 }
