@@ -1,49 +1,49 @@
 {
- "fetchedAt": "2026-12-05T13:24:52.071Z",
- "seriesIdenticalAcrossChains": false,
+ "fetchedAt": "2026-12-05T14:23:59.795Z",
+ "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7618236893,
-  "paidMicro": 4455828624,
-  "openEscrowMicro": 1412426088,
+  "putUpMicro": 7619236893,
+  "paidMicro": 4456828624,
+  "openEscrowMicro": 1413426088,
   "openByChain": {
-   "4217": 900940000,
+   "4217": 901940000,
    "8453": 511486088
   },
   "completedTasks": 566,
-  "tasksCreated": 3786,
-  "settlements": 4544,
-  "openTaskCount": 1095,
-  "releasedBackMicro": 1749982181,
+  "tasksCreated": 3787,
+  "settlements": 4545,
+  "openTaskCount": 1096,
+  "releasedBackMicro": 1748982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 1096,
    "claimed": 34,
    "review": 3,
-   "appealing": 3,
-   "open": 1095,
-   "completed": 2226,
+   "completed": 2227,
+   "appealing": 2,
    "pending_approval": 11,
    "expired": 97,
    "cancelled": 167
   },
   "modeCounts": {
+   "bounty": 3326,
    "claim": 295,
-   "bounty": 3325,
    "benchmark": 7,
    "pitch": 8,
    "auction": 1
   },
   "died": 264,
-  "decided": 2490,
-  "diedShare": 0.07260726072607261,
-  "completionShareOfDecided": 0.8939759036144578,
-  "totalTasks": 3636
+  "decided": 2491,
+  "diedShare": 0.07258729722298597,
+  "completionShareOfDecided": 0.8940184664793256,
+  "totalTasks": 3637
  },
  "concentration": {
-  "distinctPosters": 300,
-  "top1Share": 0.17656765676567657,
-  "top5Share": 0.6578657865786579,
+  "distinctPosters": 301,
+  "top1Share": 0.17651910915589772,
+  "top5Share": 0.6576849051416003,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -96,7 +96,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 24.207370737073706,
-  "submissionsTotal": 88018
+  "avgSubmissionsPerTask": 24.237833379158648,
+  "submissionsTotal": 88153
  }
 }
