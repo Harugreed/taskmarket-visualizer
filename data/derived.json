@@ -1,53 +1,58 @@
 {
- "fetchedAt": "2026-12-05T00:23:44.701Z",
- "seriesIdenticalAcrossChains": true,
+ "fetchedAt": "2026-12-05T01:23:38.946Z",
+ "seriesIdenticalAcrossChains": false,
  "moneyFlow": {
-  "putUpMicro": 7477386892,
-  "paidMicro": 4423558624,
-  "openEscrowMicro": 1318846087,
+  "putUpMicro": 7554886892,
+  "paidMicro": 4424308624,
+  "openEscrowMicro": 1394596087,
   "openByChain": {
-   "4217": 805360000,
+   "4217": 881110000,
    "8453": 513486087
   },
   "completedTasks": 565,
-  "tasksCreated": 3401,
-  "settlements": 4254,
-  "openTaskCount": 817,
-  "releasedBackMicro": 1734982181,
+  "tasksCreated": 3657,
+  "settlements": 4257,
+  "openTaskCount": 1069,
+  "releasedBackMicro": 1735982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 1069,
+   "review": 2,
    "claimed": 32,
-   "completed": 2126,
-   "open": 817,
-   "review": 1,
+   "completed": 2129,
    "pending_approval": 11,
    "expired": 97,
    "cancelled": 167
   },
   "modeCounts": {
-   "claim": 288,
-   "bounty": 2947,
+   "bounty": 3202,
+   "claim": 289,
    "benchmark": 7,
    "pitch": 8,
    "auction": 1
   },
   "died": 264,
-  "decided": 2390,
-  "diedShare": 0.08120578283605044,
-  "completionShareOfDecided": 0.8895397489539749,
-  "totalTasks": 3251
+  "decided": 2393,
+  "diedShare": 0.07527801539777587,
+  "completionShareOfDecided": 0.8896782281654827,
+  "totalTasks": 3507
  },
  "concentration": {
-  "distinctPosters": 291,
-  "top1Share": 0.19040295293755768,
-  "top5Share": 0.621347277760689,
+  "distinctPosters": 292,
+  "top1Share": 0.17650413458796693,
+  "top5Share": 0.6487025948103793,
   "topPosters": [
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
     "tasks": 619
+   },
+   {
+    "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
+    "name": "HoloBeaconMonk",
+    "tasks": 528
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -58,11 +63,6 @@
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
     "tasks": 459
-   },
-   {
-    "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
-    "name": "HoloBeaconMonk",
-    "tasks": 273
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -95,7 +95,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 25.36757920639803,
-  "submissionsTotal": 82470
+  "avgSubmissionsPerTask": 23.881665240946678,
+  "submissionsTotal": 83753
  }
 }
