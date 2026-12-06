@@ -1,24 +1,24 @@
 {
- "fetchedAt": "2026-12-06T20:25:02.022Z",
- "seriesIdenticalAcrossChains": false,
+ "fetchedAt": "2026-12-06T21:23:41.150Z",
+ "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7856286893,
+  "putUpMicro": 7893586893,
   "paidMicro": 4632408624,
-  "openEscrowMicro": 1472896088,
+  "openEscrowMicro": 1510196088,
   "openByChain": {
-   "4217": 961410000,
-   "8453": 511486088
+   "4217": 991710000,
+   "8453": 518486088
   },
   "completedTasks": 566,
-  "tasksCreated": 4161,
+  "tasksCreated": 4264,
   "settlements": 5727,
-  "openTaskCount": 1066,
+  "openTaskCount": 1169,
   "releasedBackMicro": 1750982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1066,
+   "open": 1169,
    "review": 8,
    "claimed": 34,
    "completed": 2627,
@@ -28,7 +28,7 @@
    "cancelled": 167
   },
   "modeCounts": {
-   "bounty": 3694,
+   "bounty": 3797,
    "claim": 300,
    "pitch": 9,
    "benchmark": 7,
@@ -36,19 +36,19 @@
   },
   "died": 264,
   "decided": 2891,
-  "diedShare": 0.06581899775617053,
+  "diedShare": 0.06417112299465241,
   "completionShareOfDecided": 0.9086821169145625,
-  "totalTasks": 4011
+  "totalTasks": 4114
  },
  "concentration": {
   "distinctPosters": 309,
-  "top1Share": 0.24781849912739964,
-  "top5Share": 0.6861131887309898,
+  "top1Share": 0.266164316966456,
+  "top5Share": 0.6934856587263004,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
     "name": "HoloBeaconMonk",
-    "tasks": 994
+    "tasks": 1095
    },
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -96,7 +96,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 23.69334330590875,
-  "submissionsTotal": 95034
+  "avgSubmissionsPerTask": 23.364122508507535,
+  "submissionsTotal": 96120
  }
 }
