@@ -1,49 +1,50 @@
 {
- "fetchedAt": "2026-12-06T09:23:40.085Z",
+ "fetchedAt": "2026-12-06T10:23:36.542Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7725186893,
-  "paidMicro": 4460828624,
-  "openEscrowMicro": 1512376088,
+  "putUpMicro": 7729186893,
+  "paidMicro": 4474528624,
+  "openEscrowMicro": 1503376088,
   "openByChain": {
-   "4217": 1001890000,
+   "4217": 992890000,
    "8453": 510486088
   },
   "completedTasks": 566,
-  "tasksCreated": 4095,
-  "settlements": 4586,
-  "openTaskCount": 1399,
-  "releasedBackMicro": 1751982181,
+  "tasksCreated": 4097,
+  "settlements": 4674,
+  "openTaskCount": 1369,
+  "releasedBackMicro": 1751282181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "claimed": 34,
-   "open": 1399,
-   "review": 6,
-   "completed": 2229,
+   "worker_selected": 1,
+   "claimed": 35,
+   "open": 1369,
+   "review": 5,
+   "completed": 2260,
    "appealing": 2,
    "pending_approval": 11,
    "expired": 97,
    "cancelled": 167
   },
   "modeCounts": {
-   "claim": 298,
+   "pitch": 9,
+   "claim": 299,
    "bounty": 3631,
    "benchmark": 7,
-   "pitch": 8,
    "auction": 1
   },
   "died": 264,
-  "decided": 2493,
-  "diedShare": 0.06692015209125475,
-  "completionShareOfDecided": 0.8941034897713598,
-  "totalTasks": 3945
+  "decided": 2524,
+  "diedShare": 0.06688624271598682,
+  "completionShareOfDecided": 0.8954041204437401,
+  "totalTasks": 3947
  },
  "concentration": {
-  "distinctPosters": 304,
-  "top1Share": 0.23751584283903676,
-  "top5Share": 0.6831432192648923,
+  "distinctPosters": 305,
+  "top1Share": 0.23739549024575626,
+  "top5Share": 0.6827970610590322,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -96,7 +97,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 23.560709759188846,
-  "submissionsTotal": 92947
+  "avgSubmissionsPerTask": 23.623004813782618,
+  "submissionsTotal": 93240
  }
 }
