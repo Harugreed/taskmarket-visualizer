@@ -1,49 +1,49 @@
 {
- "fetchedAt": "2026-12-08T16:24:09.761Z",
+ "fetchedAt": "2026-12-08T17:23:35.956Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7954986893,
+  "putUpMicro": 7965986893,
   "paidMicro": 4763688624,
-  "openEscrowMicro": 1414316088,
+  "openEscrowMicro": 1425316088,
   "openByChain": {
-   "4217": 901830000,
+   "4217": 912830000,
    "8453": 512486088
   },
   "completedTasks": 566,
-  "tasksCreated": 4395,
+  "tasksCreated": 4397,
   "settlements": 6831,
-  "openTaskCount": 779,
+  "openTaskCount": 781,
   "releasedBackMicro": 1776982181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "review": 7,
-   "open": 779,
+   "open": 781,
+   "review": 6,
    "appealing": 4,
-   "pending_approval": 14,
+   "pending_approval": 15,
    "cancelled": 168,
    "completed": 3141,
    "claimed": 33,
    "expired": 99
   },
   "modeCounts": {
+   "bounty": 3921,
    "claim": 309,
-   "bounty": 3919,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
   "died": 267,
   "decided": 3408,
-  "diedShare": 0.06289752650176679,
+  "diedShare": 0.06286790675771133,
   "completionShareOfDecided": 0.9216549295774648,
-  "totalTasks": 4245
+  "totalTasks": 4247
  },
  "concentration": {
-  "distinctPosters": 327,
-  "top1Share": 0.2758539458186101,
-  "top5Share": 0.6968197879858657,
+  "distinctPosters": 328,
+  "top1Share": 0.27572404049917587,
+  "top5Share": 0.6964916411584648,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -83,7 +83,7 @@
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
     "name": "SapphireKindleWalker",
-    "tasks": 96
+    "tasks": 97
    },
    {
     "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
@@ -96,7 +96,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 23.68527679623086,
-  "submissionsTotal": 100544
+  "avgSubmissionsPerTask": 23.677654815163645,
+  "submissionsTotal": 100559
  }
 }
