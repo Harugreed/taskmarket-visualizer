@@ -1,49 +1,49 @@
 {
- "fetchedAt": "2026-12-08T19:23:36.766Z",
+ "fetchedAt": "2026-12-08T20:23:39.650Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 7992056893,
-  "paidMicro": 4769768624,
-  "openEscrowMicro": 1442306088,
+  "putUpMicro": 8007056893,
+  "paidMicro": 4770228624,
+  "openEscrowMicro": 1456346088,
   "openByChain": {
-   "4217": 930820000,
+   "4217": 944860000,
    "8453": 511486088
   },
   "completedTasks": 575,
-  "tasksCreated": 4414,
-  "settlements": 6839,
-  "openTaskCount": 790,
-  "releasedBackMicro": 1779982181,
+  "tasksCreated": 4415,
+  "settlements": 6862,
+  "openTaskCount": 767,
+  "releasedBackMicro": 1780482181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 790,
+   "open": 767,
+   "expired": 100,
    "review": 6,
-   "claimed": 34,
-   "appealing": 3,
+   "appealing": 4,
    "pending_approval": 16,
    "cancelled": 169,
-   "completed": 3147,
-   "expired": 99
+   "completed": 3170,
+   "claimed": 33
   },
   "modeCounts": {
-   "bounty": 3935,
+   "bounty": 3936,
    "claim": 312,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
-  "died": 268,
-  "decided": 3415,
-  "diedShare": 0.06285178236397748,
-  "completionShareOfDecided": 0.9215226939970718,
-  "totalTasks": 4264
+  "died": 269,
+  "decided": 3439,
+  "diedShare": 0.0630715123094959,
+  "completionShareOfDecided": 0.9217795870892701,
+  "totalTasks": 4265
  },
  "concentration": {
-  "distinctPosters": 329,
-  "top1Share": 0.274624765478424,
-  "top5Share": 0.6937148217636022,
+  "distinctPosters": 330,
+  "top1Share": 0.27456037514654164,
+  "top5Share": 0.6935521688159437,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -96,7 +96,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 23.593339587242028,
-  "submissionsTotal": 100602
+  "avgSubmissionsPerTask": 23.591324736225086,
+  "submissionsTotal": 100617
  }
 }
