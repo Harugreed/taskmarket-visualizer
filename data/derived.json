@@ -1,50 +1,50 @@
 {
- "fetchedAt": "2026-12-10T02:23:37.269Z",
+ "fetchedAt": "2026-12-10T03:24:13.006Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8112266893,
+  "putUpMicro": 8114039893,
   "paidMicro": 4788298624,
-  "openEscrowMicro": 1542136088,
+  "openEscrowMicro": 1542137088,
   "openByChain": {
-   "4217": 1010650000,
+   "4217": 1010651000,
    "8453": 531486088
   },
   "completedTasks": 576,
-  "tasksCreated": 5063,
+  "tasksCreated": 5072,
   "settlements": 6985,
-  "openTaskCount": 1337,
-  "releasedBackMicro": 1781832181,
+  "openTaskCount": 1338,
+  "releasedBackMicro": 1783604181,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1337,
+   "open": 1338,
+   "expired": 106,
+   "claimed": 34,
+   "cancelled": 172,
    "appealing": 4,
    "completed": 3248,
-   "claimed": 33,
-   "expired": 102,
    "review": 5,
-   "pending_approval": 15,
-   "cancelled": 169
+   "pending_approval": 15
   },
   "modeCounts": {
-   "claim": 319,
-   "bounty": 4576,
+   "claim": 327,
+   "bounty": 4577,
    "campaign": 1,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
-  "died": 271,
-  "decided": 3519,
-  "diedShare": 0.055159780175045796,
-  "completionShareOfDecided": 0.9229894856493321,
-  "totalTasks": 4913
+  "died": 278,
+  "decided": 3526,
+  "diedShare": 0.056481105241771634,
+  "completionShareOfDecided": 0.9211571185479297,
+  "totalTasks": 4922
  },
  "concentration": {
-  "distinctPosters": 341,
-  "top1Share": 0.24099328312639934,
-  "top5Share": 0.7284754732342764,
+  "distinctPosters": 342,
+  "top1Share": 0.24055262088581877,
+  "top5Share": 0.7271434376269809,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -97,7 +97,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 20.83350295135355,
-  "submissionsTotal": 102355
+  "avgSubmissionsPerTask": 20.80190979276717,
+  "submissionsTotal": 102387
  }
 }
