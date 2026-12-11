@@ -1,50 +1,50 @@
 {
- "fetchedAt": "2026-12-10T23:23:46.321Z",
+ "fetchedAt": "2026-12-11T00:23:45.613Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8140442896,
-  "paidMicro": 4804998125,
-  "openEscrowMicro": 1555059090,
+  "putUpMicro": 8141742896,
+  "paidMicro": 4809898126,
+  "openEscrowMicro": 1551259089,
   "openByChain": {
-   "4217": 1003572000,
-   "8453": 551487090
+   "4217": 999772000,
+   "8453": 551487089
   },
   "completedTasks": 576,
-  "tasksCreated": 5090,
-  "settlements": 7032,
-  "openTaskCount": 1310,
-  "releasedBackMicro": 1780385681,
+  "tasksCreated": 5093,
+  "settlements": 7056,
+  "openTaskCount": 1301,
+  "releasedBackMicro": 1780585681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "open": 1301,
    "review": 5,
    "appealing": 2,
-   "completed": 3295,
-   "open": 1310,
+   "completed": 3307,
    "expired": 110,
    "cancelled": 175,
    "claimed": 33,
    "pending_approval": 10
   },
   "modeCounts": {
+   "bounty": 4590,
    "claim": 334,
-   "bounty": 4588,
-   "campaign": 1,
+   "campaign": 2,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
   "died": 285,
-  "decided": 3580,
-  "diedShare": 0.057692307692307696,
-  "completionShareOfDecided": 0.9203910614525139,
-  "totalTasks": 4940
+  "decided": 3592,
+  "diedShare": 0.05765729314181671,
+  "completionShareOfDecided": 0.9206570155902004,
+  "totalTasks": 4943
  },
  "concentration": {
-  "distinctPosters": 346,
-  "top1Share": 0.23967611336032388,
-  "top5Share": 0.7244939271255061,
+  "distinctPosters": 347,
+  "top1Share": 0.23953064940319643,
+  "top5Share": 0.7240542180861825,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -97,7 +97,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.009514170040486,
-  "submissionsTotal": 103787
+  "avgSubmissionsPerTask": 21.003439206959335,
+  "submissionsTotal": 103820
  }
 }
