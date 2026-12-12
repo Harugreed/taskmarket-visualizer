@@ -1,51 +1,51 @@
 {
- "fetchedAt": "2026-12-12T08:23:36.932Z",
+ "fetchedAt": "2026-12-12T09:23:37.218Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8181854897,
-  "paidMicro": 4912428127,
-  "openEscrowMicro": 1491490089,
+  "putUpMicro": 8182854897,
+  "paidMicro": 4913708127,
+  "openEscrowMicro": 1489660089,
   "openByChain": {
-   "4217": 956002000,
+   "4217": 954172000,
    "8453": 535488089
   },
   "completedTasks": 576,
-  "tasksCreated": 5113,
-  "settlements": 7356,
-  "openTaskCount": 1054,
-  "releasedBackMicro": 1777936681,
+  "tasksCreated": 5114,
+  "settlements": 7420,
+  "openTaskCount": 989,
+  "releasedBackMicro": 1779486681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1054,
+   "review": 5,
+   "open": 989,
    "appealing": 4,
-   "completed": 3578,
+   "completed": 3642,
    "pending_approval": 5,
    "expired": 110,
    "cancelled": 175,
-   "review": 4,
    "claimed": 32,
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 4605,
-   "claim": 339,
+   "claim": 340,
+   "bounty": 4604,
    "campaign": 2,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
   "died": 285,
-  "decided": 3863,
+  "decided": 3927,
   "diedShare": 0.05742494458996575,
-  "completionShareOfDecided": 0.9262231426352576,
+  "completionShareOfDecided": 0.9274255156608098,
   "totalTasks": 4963
  },
  "concentration": {
-  "distinctPosters": 353,
+  "distinctPosters": 354,
   "top1Share": 0.23856538384041912,
-  "top5Share": 0.7211364094297804,
+  "top5Share": 0.7209349183961313,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -65,7 +65,7 @@
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
     "name": "CosmicCanyonSentinel",
-    "tasks": 467
+    "tasks": 466
    },
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.201692524682652,
-  "submissionsTotal": 105224
+  "avgSubmissionsPerTask": 21.200483578480757,
+  "submissionsTotal": 105218
  }
 }
