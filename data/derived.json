@@ -1,51 +1,51 @@
 {
- "fetchedAt": "2026-12-12T13:24:08.826Z",
+ "fetchedAt": "2026-12-12T14:23:37.005Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8203854897,
-  "paidMicro": 4916848127,
-  "openEscrowMicro": 1508070089,
+  "putUpMicro": 8205854897,
+  "paidMicro": 4917808127,
+  "openEscrowMicro": 1507110089,
   "openByChain": {
-   "4217": 972582000,
+   "4217": 971622000,
    "8453": 535488089
   },
   "completedTasks": 576,
-  "tasksCreated": 5116,
-  "settlements": 7577,
-  "openTaskCount": 835,
-  "releasedBackMicro": 1778936681,
+  "tasksCreated": 5118,
+  "settlements": 7625,
+  "openTaskCount": 788,
+  "releasedBackMicro": 1780936681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 835,
+   "open": 788,
    "review": 5,
    "appealing": 4,
-   "completed": 3799,
+   "completed": 3847,
    "pending_approval": 5,
-   "expired": 110,
+   "expired": 111,
    "cancelled": 175,
    "claimed": 32,
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 4607,
+   "bounty": 4609,
    "claim": 340,
    "campaign": 2,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
-  "died": 285,
-  "decided": 4084,
-  "diedShare": 0.05739025372533226,
-  "completionShareOfDecided": 0.9302154750244858,
-  "totalTasks": 4966
+  "died": 286,
+  "decided": 4133,
+  "diedShare": 0.05756843800322061,
+  "completionShareOfDecided": 0.9308008710379869,
+  "totalTasks": 4968
  },
  "concentration": {
-  "distinctPosters": 356,
-  "top1Share": 0.23842126459927507,
-  "top5Share": 0.720700765203383,
+  "distinctPosters": 357,
+  "top1Share": 0.23832528180354268,
+  "top5Share": 0.7204106280193237,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.22351993556182,
-  "submissionsTotal": 105396
+  "avgSubmissionsPerTask": 21.21316425120773,
+  "submissionsTotal": 105387
  }
 }
