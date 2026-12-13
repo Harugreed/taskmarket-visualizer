@@ -1,27 +1,27 @@
 {
- "fetchedAt": "2026-12-13T20:23:37.240Z",
+ "fetchedAt": "2026-12-13T22:23:39.816Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8236607897,
-  "paidMicro": 5000928127,
-  "openEscrowMicro": 1451643089,
+  "putUpMicro": 8289108897,
+  "paidMicro": 5012129127,
+  "openEscrowMicro": 1493943089,
   "openByChain": {
-   "4217": 918155000,
-   "8453": 533488089
+   "4217": 928955000,
+   "8453": 564988089
   },
   "completedTasks": 585,
-  "tasksCreated": 5141,
-  "settlements": 7747,
-  "openTaskCount": 709,
-  "releasedBackMicro": 1784036681,
+  "tasksCreated": 5153,
+  "settlements": 7802,
+  "openTaskCount": 686,
+  "releasedBackMicro": 1783036681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 709,
+   "completed": 3981,
+   "open": 686,
    "appealing": 3,
    "review": 2,
-   "completed": 3946,
    "pending_approval": 8,
    "cancelled": 177,
    "claimed": 33,
@@ -29,7 +29,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 4628,
+   "bounty": 4640,
    "claim": 344,
    "campaign": 2,
    "pitch": 9,
@@ -37,15 +37,15 @@
    "auction": 1
   },
   "died": 289,
-  "decided": 4235,
-  "diedShare": 0.057904227609697455,
-  "completionShareOfDecided": 0.9317591499409681,
-  "totalTasks": 4991
+  "decided": 4270,
+  "diedShare": 0.05776534079552269,
+  "completionShareOfDecided": 0.9323185011709602,
+  "totalTasks": 5003
  },
  "concentration": {
-  "distinctPosters": 366,
-  "top1Share": 0.2372270086155079,
-  "top5Share": 0.7170907633740733,
+  "distinctPosters": 367,
+  "top1Share": 0.23665800519688188,
+  "top5Share": 0.7153707775334799,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -85,7 +85,7 @@
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
     "name": "SapphireKindleWalker",
-    "tasks": 100
+    "tasks": 101
    },
    {
     "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.234622320176317,
-  "submissionsTotal": 105982
+  "avgSubmissionsPerTask": 21.309614231461122,
+  "submissionsTotal": 106612
  }
 }
