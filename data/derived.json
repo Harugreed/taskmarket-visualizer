@@ -1,51 +1,51 @@
 {
- "fetchedAt": "2026-12-13T15:23:38.545Z",
+ "fetchedAt": "2026-12-13T16:23:36.152Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8231104897,
-  "paidMicro": 4957928127,
-  "openEscrowMicro": 1492140089,
+  "putUpMicro": 8233107897,
+  "paidMicro": 4963928127,
+  "openEscrowMicro": 1487143089,
   "openByChain": {
-   "4217": 948652000,
-   "8453": 543488089
+   "4217": 948655000,
+   "8453": 538488089
   },
   "completedTasks": 579,
-  "tasksCreated": 5134,
-  "settlements": 7705,
-  "openTaskCount": 728,
-  "releasedBackMicro": 1781036681,
+  "tasksCreated": 5139,
+  "settlements": 7709,
+  "openTaskCount": 730,
+  "releasedBackMicro": 1782036681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "pending_approval": 6,
+   "open": 730,
    "appealing": 2,
-   "open": 728,
    "review": 5,
-   "completed": 3922,
-   "pending_approval": 5,
+   "completed": 3924,
    "cancelled": 177,
    "claimed": 33,
    "expired": 111,
    "disputed": 1
   },
   "modeCounts": {
-   "claim": 343,
-   "bounty": 4622,
+   "claim": 344,
+   "bounty": 4626,
    "campaign": 2,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
   "died": 288,
-  "decided": 4210,
-  "diedShare": 0.05778491171749599,
-  "completionShareOfDecided": 0.9315914489311163,
-  "totalTasks": 4984
+  "decided": 4212,
+  "diedShare": 0.05772699939867709,
+  "completionShareOfDecided": 0.9316239316239316,
+  "totalTasks": 4989
  },
  "concentration": {
-  "distinctPosters": 364,
-  "top1Share": 0.2375601926163724,
-  "top5Share": 0.7180979133226324,
+  "distinctPosters": 366,
+  "top1Share": 0.23732210863900582,
+  "top5Share": 0.7173782321106434,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.251203852327446,
-  "submissionsTotal": 105916
+  "avgSubmissionsPerTask": 21.234315494086992,
+  "submissionsTotal": 105938
  }
 }
