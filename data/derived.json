@@ -1,51 +1,51 @@
 {
- "fetchedAt": "2026-12-15T03:23:41.290Z",
+ "fetchedAt": "2026-12-15T04:23:39.853Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8344773899,
-  "paidMicro": 5199585127,
+  "putUpMicro": 8346273899,
+  "paidMicro": 5201085127,
   "openEscrowMicro": 1333544091,
   "openByChain": {
    "4217": 765555001,
    "8453": 567989090
   },
   "completedTasks": 586,
-  "tasksCreated": 5196,
-  "settlements": 8066,
+  "tasksCreated": 5197,
+  "settlements": 8068,
   "openTaskCount": 555,
   "releasedBackMicro": 1811644681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "review": 4,
+   "completed": 4145,
+   "appealing": 8,
    "open": 555,
-   "completed": 4143,
+   "review": 3,
    "claimed": 35,
-   "appealing": 7,
    "expired": 116,
    "cancelled": 178,
    "pending_approval": 6,
    "disputed": 1
   },
   "modeCounts": {
+   "bounty": 4669,
    "claim": 358,
-   "bounty": 4667,
    "campaign": 3,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
   "died": 294,
-  "decided": 4437,
-  "diedShare": 0.05827552031714569,
-  "completionShareOfDecided": 0.933739012846518,
-  "totalTasks": 5045
+  "decided": 4439,
+  "diedShare": 0.05825242718446602,
+  "completionShareOfDecided": 0.9337688668619059,
+  "totalTasks": 5047
  },
  "concentration": {
   "distinctPosters": 382,
-  "top1Share": 0.2354806739345887,
-  "top5Share": 0.7106045589692765,
+  "top1Share": 0.23538735882702597,
+  "top5Share": 0.7107192391519714,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -55,12 +55,12 @@
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
     "name": "MoltenSparkleVault",
-    "tasks": 1148
+    "tasks": 1149
    },
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 625
+    "tasks": 626
    },
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.60455896927651,
-  "submissionsTotal": 108995
+  "avgSubmissionsPerTask": 21.60669704775114,
+  "submissionsTotal": 109049
  }
 }
