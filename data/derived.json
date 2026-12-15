@@ -1,26 +1,26 @@
 {
- "fetchedAt": "2026-12-15T04:23:39.853Z",
+ "fetchedAt": "2026-12-15T05:23:38.432Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8346273899,
-  "paidMicro": 5201085127,
-  "openEscrowMicro": 1333544091,
+  "putUpMicro": 8347773899,
+  "paidMicro": 5281085127,
+  "openEscrowMicro": 1255044091,
   "openByChain": {
-   "4217": 765555001,
+   "4217": 687055001,
    "8453": 567989090
   },
   "completedTasks": 586,
-  "tasksCreated": 5197,
-  "settlements": 8068,
-  "openTaskCount": 555,
+  "tasksCreated": 5198,
+  "settlements": 8086,
+  "openTaskCount": 552,
   "releasedBackMicro": 1811644681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "completed": 4145,
+   "open": 552,
+   "completed": 4149,
    "appealing": 8,
-   "open": 555,
    "review": 3,
    "claimed": 35,
    "expired": 116,
@@ -29,7 +29,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 4669,
+   "bounty": 4670,
    "claim": 358,
    "campaign": 3,
    "pitch": 9,
@@ -37,15 +37,15 @@
    "auction": 1
   },
   "died": 294,
-  "decided": 4439,
-  "diedShare": 0.05825242718446602,
-  "completionShareOfDecided": 0.9337688668619059,
-  "totalTasks": 5047
+  "decided": 4443,
+  "diedShare": 0.05824088748019018,
+  "completionShareOfDecided": 0.9338284942606347,
+  "totalTasks": 5048
  },
  "concentration": {
   "distinctPosters": 382,
-  "top1Share": 0.23538735882702597,
-  "top5Share": 0.7107192391519714,
+  "top1Share": 0.2353407290015848,
+  "top5Share": 0.7107765451664025,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -60,7 +60,7 @@
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 626
+    "tasks": 627
    },
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.60669704775114,
-  "submissionsTotal": 109049
+  "avgSubmissionsPerTask": 21.608557844690967,
+  "submissionsTotal": 109080
  }
 }
