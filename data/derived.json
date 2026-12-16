@@ -1,24 +1,24 @@
 {
- "fetchedAt": "2026-12-16T02:23:38.879Z",
+ "fetchedAt": "2026-12-16T03:23:39.948Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8479333899,
+  "putUpMicro": 8532933899,
   "paidMicro": 5438736127,
-  "openEscrowMicro": 1232763091,
+  "openEscrowMicro": 1286363091,
   "openByChain": {
-   "4217": 616765001,
+   "4217": 670365001,
    "8453": 615998090
   },
   "completedTasks": 586,
-  "tasksCreated": 5248,
+  "tasksCreated": 5427,
   "settlements": 8189,
-  "openTaskCount": 552,
+  "openTaskCount": 731,
   "releasedBackMicro": 1807834681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 552,
+   "open": 731,
    "completed": 4202,
    "appealing": 3,
    "review": 5,
@@ -29,7 +29,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 4718,
+   "bounty": 4897,
    "claim": 360,
    "campaign": 3,
    "pitch": 9,
@@ -38,19 +38,19 @@
   },
   "died": 296,
   "decided": 4498,
-  "diedShare": 0.058061985092193014,
+  "diedShare": 0.056092476786052684,
   "completionShareOfDecided": 0.9341929746554024,
-  "totalTasks": 5098
+  "totalTasks": 5277
  },
  "concentration": {
   "distinctPosters": 389,
-  "top1Share": 0.2361710474695959,
-  "top5Share": 0.7081208316987053,
+  "top1Share": 0.26170172446465795,
+  "top5Share": 0.7180216031836271,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
     "name": "HoloBeaconMonk",
-    "tasks": 1204
+    "tasks": 1381
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -60,7 +60,7 @@
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 633
+    "tasks": 635
    },
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 21.811690859160453,
-  "submissionsTotal": 111196
+  "avgSubmissionsPerTask": 21.20371423157097,
+  "submissionsTotal": 111892
  }
 }
