@@ -1,35 +1,35 @@
 {
- "fetchedAt": "2026-12-16T19:23:39.428Z",
+ "fetchedAt": "2026-12-16T20:23:39.459Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8903633899,
+  "putUpMicro": 8904883899,
   "paidMicro": 5519546127,
-  "openEscrowMicro": 1574253091,
+  "openEscrowMicro": 1575503091,
   "openByChain": {
-   "4217": 993755001,
+   "4217": 995005001,
    "8453": 580498090
   },
   "completedTasks": 586,
-  "tasksCreated": 6153,
+  "tasksCreated": 6158,
   "settlements": 8350,
-  "openTaskCount": 1346,
+  "openTaskCount": 1351,
   "releasedBackMicro": 1809834681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1346,
+   "open": 1351,
    "claimed": 33,
    "completed": 4310,
-   "appealing": 2,
-   "review": 5,
+   "appealing": 3,
+   "review": 4,
    "pending_approval": 7,
    "expired": 120,
    "cancelled": 179,
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 5620,
+   "bounty": 5625,
    "claim": 363,
    "campaign": 3,
    "pitch": 9,
@@ -38,14 +38,14 @@
   },
   "died": 299,
   "decided": 4609,
-  "diedShare": 0.04980842911877394,
+  "diedShare": 0.04976697736351531,
   "completionShareOfDecided": 0.9351269255803862,
-  "totalTasks": 6003
+  "totalTasks": 6008
  },
  "concentration": {
   "distinctPosters": 392,
-  "top1Share": 0.3028485757121439,
-  "top5Share": 0.7471264367816092,
+  "top1Share": 0.3025965379494008,
+  "top5Share": 0.7473368841544608,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -60,7 +60,7 @@
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 644
+    "tasks": 649
    },
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.148425787106447,
-  "submissionsTotal": 114948
+  "avgSubmissionsPerTask": 19.15163115845539,
+  "submissionsTotal": 115063
  }
 }
