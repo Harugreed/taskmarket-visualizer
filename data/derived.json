@@ -1,51 +1,51 @@
 {
- "fetchedAt": "2026-12-16T14:23:40.139Z",
+ "fetchedAt": "2026-12-16T15:23:38.470Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8693833899,
-  "paidMicro": 5511736127,
-  "openEscrowMicro": 1370263091,
+  "putUpMicro": 8694833899,
+  "paidMicro": 5512736127,
+  "openEscrowMicro": 1369263091,
   "openByChain": {
-   "4217": 789765001,
+   "4217": 788765001,
    "8453": 580498090
   },
   "completedTasks": 586,
-  "tasksCreated": 5728,
-  "settlements": 8242,
-  "openTaskCount": 1007,
-  "releasedBackMicro": 1811834681,
+  "tasksCreated": 5729,
+  "settlements": 8243,
+  "openTaskCount": 1006,
+  "releasedBackMicro": 1812834681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1007,
-   "appealing": 3,
-   "completed": 4223,
-   "claimed": 33,
+   "claimed": 34,
+   "open": 1006,
+   "appealing": 2,
+   "completed": 4224,
    "review": 4,
    "expired": 120,
    "pending_approval": 9,
-   "cancelled": 178,
+   "cancelled": 179,
    "disputed": 1
   },
   "modeCounts": {
+   "claim": 363,
    "bounty": 5196,
-   "claim": 362,
    "campaign": 3,
    "pitch": 9,
    "benchmark": 7,
    "auction": 1
   },
-  "died": 298,
-  "decided": 4521,
-  "diedShare": 0.05342416636787379,
-  "completionShareOfDecided": 0.9340853793408538,
-  "totalTasks": 5578
+  "died": 299,
+  "decided": 4523,
+  "diedShare": 0.05359383402043377,
+  "completionShareOfDecided": 0.9338934335617952,
+  "totalTasks": 5579
  },
  "concentration": {
   "distinctPosters": 392,
-  "top1Share": 0.294908569379706,
-  "top5Share": 0.7282179992828971,
+  "top1Share": 0.2948557089084065,
+  "top5Share": 0.7280874708729163,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 20.529939046253137,
-  "submissionsTotal": 114516
+  "avgSubmissionsPerTask": 20.534504391468005,
+  "submissionsTotal": 114562
  }
 }
