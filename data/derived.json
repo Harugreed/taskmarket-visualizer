@@ -1,27 +1,27 @@
 {
- "fetchedAt": "2026-12-16T17:23:39.044Z",
+ "fetchedAt": "2026-12-16T18:23:39.830Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 8737433899,
-  "paidMicro": 5516736127,
-  "openEscrowMicro": 1411863091,
+  "putUpMicro": 8901113899,
+  "paidMicro": 5518906127,
+  "openEscrowMicro": 1573143091,
   "openByChain": {
-   "4217": 831365001,
+   "4217": 992645001,
    "8453": 580498090
   },
   "completedTasks": 586,
-  "tasksCreated": 5800,
-  "settlements": 8246,
-  "openTaskCount": 1077,
-  "releasedBackMicro": 1808834681,
+  "tasksCreated": 6027,
+  "settlements": 8334,
+  "openTaskCount": 1230,
+  "releasedBackMicro": 1809064681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1077,
+   "open": 1230,
    "claimed": 34,
+   "completed": 4302,
    "appealing": 2,
-   "completed": 4227,
    "review": 4,
    "expired": 120,
    "pending_approval": 6,
@@ -29,7 +29,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 5267,
+   "bounty": 5495,
    "claim": 363,
    "campaign": 3,
    "pitch": 9,
@@ -37,25 +37,25 @@
    "auction": 1
   },
   "died": 299,
-  "decided": 4526,
-  "diedShare": 0.05292035398230088,
-  "completionShareOfDecided": 0.9339372514361467,
-  "totalTasks": 5650
+  "decided": 4601,
+  "diedShare": 0.05086764205512079,
+  "completionShareOfDecided": 0.9350141273636166,
+  "totalTasks": 5878
  },
  "concentration": {
   "distinctPosters": 392,
-  "top1Share": 0.303716814159292,
-  "top5Share": 0.7315044247787611,
+  "top1Share": 0.30928887376658726,
+  "top5Share": 0.7417488941816944,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
     "name": "HoloBeaconMonk",
-    "tasks": 1716
+    "tasks": 1818
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
     "name": "MoltenSparkleVault",
-    "tasks": 1149
+    "tasks": 1274
    },
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -80,7 +80,7 @@
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
     "name": "SapphireKindleWalker",
-    "tasks": 109
+    "tasks": 110
    },
    {
     "wallet": "0xc0566e4f2760cd01d53727cb16d3a829c5787a63",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 20.296283185840707,
-  "submissionsTotal": 114674
+  "avgSubmissionsPerTask": 19.52670976522627,
+  "submissionsTotal": 114778
  }
 }
