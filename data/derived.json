@@ -1,26 +1,26 @@
 {
- "fetchedAt": "2026-12-17T08:23:38.586Z",
+ "fetchedAt": "2026-12-17T09:24:15.886Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9132883899,
-  "paidMicro": 5520546127,
-  "openEscrowMicro": 1790002091,
+  "putUpMicro": 9135883899,
+  "paidMicro": 5520796127,
+  "openEscrowMicro": 1792752091,
   "openByChain": {
-   "4217": 1204504001,
-   "8453": 585498090
+   "4217": 1206254001,
+   "8453": 586498090
   },
   "completedTasks": 586,
-  "tasksCreated": 6162,
-  "settlements": 8351,
-  "openTaskCount": 1348,
+  "tasksCreated": 6164,
+  "settlements": 8354,
+  "openTaskCount": 1349,
   "releasedBackMicro": 1822335681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1348,
+   "open": 1349,
+   "completed": 4312,
    "claimed": 33,
-   "completed": 4311,
    "appealing": 4,
    "review": 4,
    "pending_approval": 9,
@@ -29,7 +29,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 5629,
+   "bounty": 5631,
    "claim": 363,
    "campaign": 3,
    "pitch": 9,
@@ -37,15 +37,15 @@
    "auction": 1
   },
   "died": 302,
-  "decided": 4613,
-  "diedShare": 0.05023286759813706,
-  "completionShareOfDecided": 0.9345328419683503,
-  "totalTasks": 6012
+  "decided": 4614,
+  "diedShare": 0.05021616228799468,
+  "completionShareOfDecided": 0.9345470307758994,
+  "totalTasks": 6014
  },
  "concentration": {
   "distinctPosters": 395,
-  "top1Share": 0.3023952095808383,
-  "top5Share": 0.7468396540252827,
+  "top1Share": 0.30229464582640503,
+  "top5Share": 0.7467575656800798,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -60,7 +60,7 @@
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
     "name": "IndigoSleetDragon",
-    "tasks": 649
+    "tasks": 650
    },
    {
     "wallet": "0xc54fa531a11d73a8cc2be3ad6a6e764daae42ec3",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.355123087159015,
-  "submissionsTotal": 116363
+  "avgSubmissionsPerTask": 19.36298636514799,
+  "submissionsTotal": 116449
  }
 }
