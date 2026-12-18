@@ -1,9 +1,9 @@
 {
- "fetchedAt": "2026-12-18T01:23:37.027Z",
+ "fetchedAt": "2026-12-18T02:23:42.074Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
   "putUpMicro": 9179283899,
-  "paidMicro": 5535296127,
+  "paidMicro": 5536296127,
   "openEscrowMicro": 1819952091,
   "openByChain": {
    "4217": 1219554001,
@@ -11,19 +11,19 @@
   },
   "completedTasks": 586,
   "tasksCreated": 6240,
-  "settlements": 8370,
+  "settlements": 8371,
   "openTaskCount": 1408,
-  "releasedBackMicro": 1824035681,
+  "releasedBackMicro": 1823035681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
    "open": 1408,
-   "completed": 4320,
+   "completed": 4321,
    "claimed": 33,
    "review": 3,
-   "appealing": 3,
    "pending_approval": 18,
+   "appealing": 2,
    "expired": 125,
    "cancelled": 179,
    "disputed": 1
@@ -37,9 +37,9 @@
    "auction": 1
   },
   "died": 304,
-  "decided": 4624,
+  "decided": 4625,
   "diedShare": 0.04991789819376026,
-  "completionShareOfDecided": 0.9342560553633218,
+  "completionShareOfDecided": 0.9342702702702703,
   "totalTasks": 6090
  },
  "concentration": {
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.385221674876846,
-  "submissionsTotal": 118056
+  "avgSubmissionsPerTask": 19.408866995073893,
+  "submissionsTotal": 118200
  }
 }
