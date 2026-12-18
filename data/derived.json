@@ -1,29 +1,29 @@
 {
- "fetchedAt": "2026-12-18T06:23:37.611Z",
+ "fetchedAt": "2026-12-18T07:23:43.847Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
   "putUpMicro": 9210783899,
   "paidMicro": 5536296127,
-  "openEscrowMicro": 1851452091,
+  "openEscrowMicro": 1816452091,
   "openByChain": {
-   "4217": 1219554001,
+   "4217": 1184554001,
    "8453": 631898090
   },
   "completedTasks": 586,
   "tasksCreated": 6242,
   "settlements": 8371,
-  "openTaskCount": 1410,
-  "releasedBackMicro": 1823035681,
+  "openTaskCount": 1408,
+  "releasedBackMicro": 1858035681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1410,
+   "open": 1408,
    "completed": 4321,
    "claimed": 33,
-   "review": 3,
-   "pending_approval": 18,
+   "pending_approval": 22,
    "appealing": 2,
+   "review": 1,
    "expired": 125,
    "cancelled": 179,
    "disputed": 1
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.46897570584373,
-  "submissionsTotal": 118605
+  "avgSubmissionsPerTask": 19.480302035456337,
+  "submissionsTotal": 118674
  }
 }
