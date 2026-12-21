@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-21T15:23:37.987Z",
+ "fetchedAt": "2026-12-21T16:23:39.491Z",
  "combined": [
   {
    "week": "2026-06-29",
@@ -128,8 +128,8 @@
   },
   {
    "week": "2026-12-21",
-   "distinctPosters": 2,
-   "tasks": 4
+   "distinctPosters": 4,
+   "tasks": 6
   }
  ],
  "tempo": [
@@ -180,8 +180,8 @@
   },
   {
    "week": "2026-12-21",
-   "distinctPosters": 2,
-   "tasks": 4
+   "distinctPosters": 3,
+   "tasks": 5
   }
  ],
  "base": [
@@ -309,6 +309,11 @@
    "week": "2026-12-14",
    "distinctPosters": 12,
    "tasks": 33
+  },
+  {
+   "week": "2026-12-21",
+   "distinctPosters": 1,
+   "tasks": 1
   }
  ],
  "method": "Distinct requester wallet addresses grouped by ISO week (Monday) of task createdAt, from paginated /api/tasks for both chains, deduplicated by task id."
