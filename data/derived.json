@@ -1,27 +1,27 @@
 {
- "fetchedAt": "2026-12-22T16:23:40.179Z",
+ "fetchedAt": "2026-12-22T18:23:40.643Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9360583899,
+  "putUpMicro": 9362583899,
   "paidMicro": 5870896127,
-  "openEscrowMicro": 1611152091,
+  "openEscrowMicro": 1606652091,
   "openByChain": {
-   "4217": 916754001,
-   "8453": 694398090
+   "4217": 919754001,
+   "8453": 686898090
   },
   "completedTasks": 600,
-  "tasksCreated": 6263,
+  "tasksCreated": 6363,
   "settlements": 8834,
-  "openTaskCount": 1221,
-  "releasedBackMicro": 1878535681,
+  "openTaskCount": 1321,
+  "releasedBackMicro": 1885035681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1221,
-   "completed": 4524,
-   "pending_approval": 22,
+   "open": 1321,
+   "completed": 4525,
    "appealing": 1,
+   "pending_approval": 21,
    "review": 1,
    "expired": 131,
    "cancelled": 179,
@@ -30,7 +30,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 5720,
+   "bounty": 5820,
    "claim": 368,
    "campaign": 6,
    "pitch": 11,
@@ -38,15 +38,15 @@
    "auction": 1
   },
   "died": 310,
-  "decided": 4834,
-  "diedShare": 0.05071159823327335,
-  "completionShareOfDecided": 0.9358709143566405,
-  "totalTasks": 6113
+  "decided": 4835,
+  "diedShare": 0.04989538065346853,
+  "completionShareOfDecided": 0.9358841778697001,
+  "totalTasks": 6213
  },
  "concentration": {
   "distinctPosters": 402,
-  "top1Share": 0.30934074922296745,
-  "top5Share": 0.7467691804351382,
+  "top1Share": 0.3043618219861581,
+  "top5Share": 0.7508450024142926,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -56,7 +56,7 @@
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
     "name": "MoltenSparkleVault",
-    "tasks": 1399
+    "tasks": 1499
    },
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -99,7 +99,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.9869131359398,
-  "submissionsTotal": 122180
+  "avgSubmissionsPerTask": 19.68501529051988,
+  "submissionsTotal": 122303
  }
 }
