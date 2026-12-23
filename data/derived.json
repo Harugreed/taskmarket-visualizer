@@ -1,26 +1,26 @@
 {
- "fetchedAt": "2026-12-23T20:23:37.479Z",
+ "fetchedAt": "2026-12-23T21:23:38.931Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9470133899,
+  "putUpMicro": 9473233899,
   "paidMicro": 6170546127,
-  "openEscrowMicro": 1398102091,
+  "openEscrowMicro": 1400452091,
   "openByChain": {
-   "4217": 721204001,
-   "8453": 676898090
+   "4217": 722204001,
+   "8453": 678248090
   },
   "completedTasks": 600,
-  "tasksCreated": 6812,
+  "tasksCreated": 6826,
   "settlements": 10907,
-  "openTaskCount": 995,
-  "releasedBackMicro": 1901485681,
+  "openTaskCount": 1007,
+  "releasedBackMicro": 1902235681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 995,
-   "completed": 5295,
-   "pending_approval": 24,
+   "open": 1007,
+   "completed": 5296,
+   "pending_approval": 25,
    "review": 1,
    "expired": 134,
    "cancelled": 179,
@@ -29,23 +29,23 @@
    "disputed": 1
   },
   "modeCounts": {
+   "bounty": 6274,
    "campaign": 10,
-   "bounty": 6264,
-   "pitch": 12,
-   "claim": 368,
-   "benchmark": 7,
-   "auction": 1
+   "pitch": 13,
+   "claim": 369,
+   "benchmark": 8,
+   "auction": 2
   },
   "died": 313,
-  "decided": 5608,
-  "diedShare": 0.046982888021615134,
-  "completionShareOfDecided": 0.9441868758915835,
-  "totalTasks": 6662
+  "decided": 5609,
+  "diedShare": 0.04688436189334931,
+  "completionShareOfDecided": 0.944196826528793,
+  "totalTasks": 6676
  },
  "concentration": {
-  "distinctPosters": 406,
-  "top1Share": 0.3194235965175623,
-  "top5Share": 0.7586310417292105,
+  "distinctPosters": 408,
+  "top1Share": 0.31875374475733975,
+  "top5Share": 0.7570401437986819,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.216451516061245,
-  "submissionsTotal": 128020
+  "avgSubmissionsPerTask": 19.204014379868184,
+  "submissionsTotal": 128206
  }
 }
