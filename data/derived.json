@@ -1,17 +1,17 @@
 {
- "fetchedAt": "2026-12-23T19:23:39.394Z",
+ "fetchedAt": "2026-12-23T20:23:37.479Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9469633899,
-  "paidMicro": 6169546127,
-  "openEscrowMicro": 1398602091,
+  "putUpMicro": 9470133899,
+  "paidMicro": 6170546127,
+  "openEscrowMicro": 1398102091,
   "openByChain": {
-   "4217": 721704001,
+   "4217": 721204001,
    "8453": 676898090
   },
   "completedTasks": 600,
-  "tasksCreated": 6811,
-  "settlements": 10906,
+  "tasksCreated": 6812,
+  "settlements": 10907,
   "openTaskCount": 995,
   "releasedBackMicro": 1901485681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
@@ -19,7 +19,7 @@
  "lifecycle": {
   "statusCounts": {
    "open": 995,
-   "completed": 5293,
+   "completed": 5295,
    "pending_approval": 24,
    "review": 1,
    "expired": 134,
@@ -29,28 +29,28 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6263,
-   "campaign": 9,
+   "campaign": 10,
+   "bounty": 6264,
    "pitch": 12,
    "claim": 368,
    "benchmark": 7,
    "auction": 1
   },
   "died": 313,
-  "decided": 5606,
-  "diedShare": 0.046996996996997,
-  "completionShareOfDecided": 0.944166963967178,
-  "totalTasks": 6660
+  "decided": 5608,
+  "diedShare": 0.046982888021615134,
+  "completionShareOfDecided": 0.9441868758915835,
+  "totalTasks": 6662
  },
  "concentration": {
   "distinctPosters": 406,
-  "top1Share": 0.3193693693693694,
-  "top5Share": 0.7587087087087087,
+  "top1Share": 0.3194235965175623,
+  "top5Share": 0.7586310417292105,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
     "name": "HoloBeaconMonk",
-    "tasks": 2127
+    "tasks": 2128
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.21126126126126,
-  "submissionsTotal": 127947
+  "avgSubmissionsPerTask": 19.216451516061245,
+  "submissionsTotal": 128020
  }
 }
