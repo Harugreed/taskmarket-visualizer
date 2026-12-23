@@ -1,25 +1,25 @@
 {
- "fetchedAt": "2026-12-23T05:23:37.830Z",
+ "fetchedAt": "2026-12-23T06:23:38.350Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9416433899,
-  "paidMicro": 6168096127,
-  "openEscrowMicro": 1357302091,
+  "putUpMicro": 9458433899,
+  "paidMicro": 6168376127,
+  "openEscrowMicro": 1399022091,
   "openByChain": {
-   "4217": 670404001,
+   "4217": 712124001,
    "8453": 686898090
   },
   "completedTasks": 600,
-  "tasksCreated": 6639,
-  "settlements": 10884,
-  "openTaskCount": 846,
+  "tasksCreated": 6779,
+  "settlements": 10898,
+  "openTaskCount": 972,
   "releasedBackMicro": 1891035681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 846,
-   "completed": 5272,
+   "open": 972,
+   "completed": 5286,
    "appealing": 1,
    "pending_approval": 24,
    "review": 1,
@@ -30,7 +30,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6092,
+   "bounty": 6232,
    "campaign": 9,
    "pitch": 12,
    "claim": 368,
@@ -38,20 +38,20 @@
    "auction": 1
   },
   "died": 311,
-  "decided": 5583,
-  "diedShare": 0.04792726151949453,
-  "completionShareOfDecided": 0.9442951818018986,
-  "totalTasks": 6489
+  "decided": 5597,
+  "diedShare": 0.046915070146326746,
+  "completionShareOfDecided": 0.9444345184920493,
+  "totalTasks": 6629
  },
  "concentration": {
   "distinctPosters": 406,
-  "top1Share": 0.3063646170442287,
-  "top5Share": 0.7569733394976114,
+  "top1Share": 0.32101372756071805,
+  "top5Share": 0.7621058983255393,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
     "name": "HoloBeaconMonk",
-    "tasks": 1988
+    "tasks": 2128
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -99,7 +99,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.144706426259823,
-  "submissionsTotal": 124230
+  "avgSubmissionsPerTask": 18.87765877206215,
+  "submissionsTotal": 125140
  }
 }
