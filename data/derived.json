@@ -1,25 +1,25 @@
 {
- "fetchedAt": "2026-12-24T00:23:40.700Z",
+ "fetchedAt": "2026-12-24T01:23:38.208Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9577883899,
-  "paidMicro": 6170796127,
-  "openEscrowMicro": 1500602091,
+  "putUpMicro": 9594883899,
+  "paidMicro": 6177796127,
+  "openEscrowMicro": 1510602091,
   "openByChain": {
-   "4217": 782354001,
+   "4217": 792354001,
    "8453": 718248090
   },
   "completedTasks": 601,
-  "tasksCreated": 6937,
-  "settlements": 10908,
-  "openTaskCount": 1117,
+  "tasksCreated": 6939,
+  "settlements": 10965,
+  "openTaskCount": 1116,
   "releasedBackMicro": 1906485681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 1117,
-   "completed": 5298,
+   "open": 1116,
+   "completed": 5300,
    "pending_approval": 24,
    "review": 1,
    "expired": 134,
@@ -29,7 +29,7 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6384,
+   "bounty": 6385,
    "campaign": 11,
    "pitch": 13,
    "claim": 369,
@@ -37,20 +37,20 @@
    "auction": 2
   },
   "died": 313,
-  "decided": 5611,
-  "diedShare": 0.04611757772211581,
-  "completionShareOfDecided": 0.944216717162716,
-  "totalTasks": 6787
+  "decided": 5613,
+  "diedShare": 0.04611078373600471,
+  "completionShareOfDecided": 0.944236593621949,
+  "totalTasks": 6788
  },
  "concentration": {
   "distinctPosters": 408,
-  "top1Share": 0.3293060262266097,
-  "top5Share": 0.760424340651245,
+  "top1Share": 0.3291101944608132,
+  "top5Share": 0.7601649970536241,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
     "name": "HoloBeaconMonk",
-    "tasks": 2235
+    "tasks": 2234
    },
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
@@ -98,7 +98,7 @@
     "tasks": 53
    }
   ],
-  "avgSubmissionsPerTask": 19.176366583173714,
-  "submissionsTotal": 130150
+  "avgSubmissionsPerTask": 19.198585739540366,
+  "submissionsTotal": 130320
  }
 }
