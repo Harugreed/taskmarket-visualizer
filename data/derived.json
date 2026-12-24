@@ -1,49 +1,49 @@
 {
- "fetchedAt": "2026-12-24T16:23:37.911Z",
+ "fetchedAt": "2026-12-24T17:23:43.027Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9599133899,
+  "putUpMicro": 9599383899,
   "paidMicro": 6250897127,
-  "openEscrowMicro": 1438452091,
+  "openEscrowMicro": 1436102091,
   "openByChain": {
-   "4217": 719404001,
+   "4217": 717054001,
    "8453": 719048090
   },
   "completedTasks": 602,
-  "tasksCreated": 6967,
+  "tasksCreated": 6992,
   "settlements": 11680,
-  "openTaskCount": 900,
-  "releasedBackMicro": 1909784681,
+  "openTaskCount": 916,
+  "releasedBackMicro": 1912384681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 900,
-   "completed": 5530,
-   "expired": 132,
+   "open": 916,
+   "completed": 5519,
+   "expired": 128,
    "pending_approval": 26,
    "review": 1,
    "cancelled": 178,
-   "claimed": 32,
+   "claimed": 31,
    "worker_selected": 1,
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6404,
+   "bounty": 6414,
    "campaign": 11,
    "pitch": 13,
-   "claim": 364,
+   "claim": 354,
    "benchmark": 8,
    "auction": 1
   },
-  "died": 310,
-  "decided": 5840,
-  "diedShare": 0.04558153212762829,
-  "completionShareOfDecided": 0.946917808219178,
+  "died": 306,
+  "decided": 5825,
+  "diedShare": 0.044993383325981476,
+  "completionShareOfDecided": 0.9474678111587983,
   "totalTasks": 6801
  },
  "concentration": {
-  "distinctPosters": 408,
+  "distinctPosters": 407,
   "top1Share": 0.3286281429201588,
   "top5Share": 0.7588589913248052,
   "topPosters": [
@@ -88,17 +88,17 @@
     "tasks": 108
    },
    {
+    "wallet": "0x29cd3479b651d860d9600d4ff28b7b76d4187e1b",
+    "name": "AeroChasmWolf",
+    "tasks": 101
+   },
+   {
     "wallet": "0x436326b6772851ca8bd84f27e48d77a8668b34bd",
     "name": "LunarCoilCrystal",
     "tasks": 90
-   },
-   {
-    "wallet": "0x29cd3479b651d860d9600d4ff28b7b76d4187e1b",
-    "name": "AeroChasmWolf",
-    "tasks": 76
    }
   ],
-  "avgSubmissionsPerTask": 19.466990148507573,
-  "submissionsTotal": 132395
+  "avgSubmissionsPerTask": 19.424790471989414,
+  "submissionsTotal": 132108
  }
 }
