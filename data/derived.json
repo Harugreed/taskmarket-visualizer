@@ -1,51 +1,51 @@
 {
- "fetchedAt": "2026-12-24T07:23:38.542Z",
+ "fetchedAt": "2026-12-24T08:23:41.541Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9595883899,
-  "paidMicro": 6221196127,
-  "openEscrowMicro": 1467202091,
+  "putUpMicro": 9598133899,
+  "paidMicro": 6250896127,
+  "openEscrowMicro": 1438652091,
   "openByChain": {
-   "4217": 748954001,
+   "4217": 720404001,
    "8453": 718248090
   },
   "completedTasks": 601,
-  "tasksCreated": 6940,
-  "settlements": 11382,
-  "openTaskCount": 977,
-  "releasedBackMicro": 1907485681,
+  "tasksCreated": 6966,
+  "settlements": 11679,
+  "openTaskCount": 901,
+  "releasedBackMicro": 1908585681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 977,
-   "completed": 5440,
+   "open": 901,
+   "completed": 5529,
+   "expired": 132,
    "pending_approval": 25,
    "review": 1,
-   "expired": 134,
-   "cancelled": 179,
+   "cancelled": 178,
    "claimed": 32,
    "worker_selected": 1,
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6387,
+   "bounty": 6403,
    "campaign": 11,
    "pitch": 13,
-   "claim": 369,
+   "claim": 364,
    "benchmark": 8,
-   "auction": 2
+   "auction": 1
   },
-  "died": 313,
-  "decided": 5753,
-  "diedShare": 0.04609720176730486,
-  "completionShareOfDecided": 0.9455936033373892,
-  "totalTasks": 6790
+  "died": 310,
+  "decided": 5839,
+  "diedShare": 0.045588235294117645,
+  "completionShareOfDecided": 0.9469087172461038,
+  "totalTasks": 6800
  },
  "concentration": {
-  "distinctPosters": 409,
-  "top1Share": 0.329160530191458,
-  "top5Share": 0.7600883652430044,
+  "distinctPosters": 408,
+  "top1Share": 0.3286764705882353,
+  "top5Share": 0.7589705882352941,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -93,12 +93,12 @@
     "tasks": 90
    },
    {
-    "wallet": "0x14a6b1632e62c675595ef825d64155a8f5e12ec3",
-    "name": "PeridotBalladRaptor",
-    "tasks": 53
+    "wallet": "0x29cd3479b651d860d9600d4ff28b7b76d4187e1b",
+    "name": "AeroChasmWolf",
+    "tasks": 76
    }
   ],
-  "avgSubmissionsPerTask": 19.324889543446243,
-  "submissionsTotal": 131216
+  "avgSubmissionsPerTask": 19.20544117647059,
+  "submissionsTotal": 130597
  }
 }
