@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-28T17:23:43.174Z",
+ "fetchedAt": "2026-12-28T20:23:37.639Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9735561534,
+  "putUpMicro": 9741561534,
   "paidMicro": 6332807127,
   "openEscrowMicro": 1463269726,
   "openByChain": {
@@ -10,17 +10,17 @@
    "8453": 705118090
   },
   "completedTasks": 614,
-  "tasksCreated": 7023,
+  "tasksCreated": 7025,
   "settlements": 12133,
   "openTaskCount": 698,
-  "releasedBackMicro": 1939484681,
+  "releasedBackMicro": 1945484681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
+   "claimed": 32,
    "open": 698,
    "completed": 5745,
-   "claimed": 31,
    "expired": 138,
    "cancelled": 178,
    "pending_approval": 26,
@@ -28,23 +28,23 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6430,
-   "campaign": 13,
-   "claim": 353,
+   "claim": 354,
+   "bounty": 6429,
+   "campaign": 14,
    "pitch": 13,
    "benchmark": 8,
    "auction": 1
   },
   "died": 316,
   "decided": 6061,
-  "diedShare": 0.046347902610736284,
+  "diedShare": 0.04634110573397859,
   "completionShareOfDecided": 0.9478633888797228,
-  "totalTasks": 6818
+  "totalTasks": 6819
  },
  "concentration": {
-  "distinctPosters": 412,
-  "top1Share": 0.3275154004106776,
-  "top5Share": 0.75564681724846,
+  "distinctPosters": 414,
+  "top1Share": 0.3274673705821968,
+  "top5Share": 0.7553893532776067,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -54,7 +54,7 @@
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
     "name": "MoltenSparkleVault",
-    "tasks": 1649
+    "tasks": 1650
    },
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -69,7 +69,7 @@
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
     "name": "VintageVerseDruid",
-    "tasks": 151
+    "tasks": 149
    },
    {
     "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
@@ -97,7 +97,7 @@
     "tasks": 90
    }
   ],
-  "avgSubmissionsPerTask": 20.833528894103843,
-  "submissionsTotal": 142043
+  "avgSubmissionsPerTask": 20.842058952925647,
+  "submissionsTotal": 142122
  }
 }
