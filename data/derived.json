@@ -1,30 +1,30 @@
 {
- "fetchedAt": "2026-12-29T22:23:38.624Z",
+ "fetchedAt": "2026-12-29T23:23:40.220Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9746061534,
+  "putUpMicro": 9747061534,
   "paidMicro": 6336487127,
-  "openEscrowMicro": 1422889726,
+  "openEscrowMicro": 1424889726,
   "openByChain": {
-   "4217": 757231636,
+   "4217": 759231636,
    "8453": 665658090
   },
   "completedTasks": 614,
-  "tasksCreated": 7047,
+  "tasksCreated": 7048,
   "settlements": 12142,
-  "openTaskCount": 710,
-  "releasedBackMicro": 1986684681,
+  "openTaskCount": 712,
+  "releasedBackMicro": 1985684681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 710,
+   "open": 712,
    "appealing": 1,
    "review": 2,
-   "completed": 5750,
-   "pending_approval": 27,
+   "completed": 5749,
    "expired": 138,
    "cancelled": 178,
+   "pending_approval": 26,
    "claimed": 30,
    "disputed": 1
   },
@@ -37,15 +37,15 @@
    "auction": 1
   },
   "died": 316,
-  "decided": 6066,
+  "decided": 6065,
   "diedShare": 0.046219101945297644,
-  "completionShareOfDecided": 0.9479063633366304,
+  "completionShareOfDecided": 0.9478977741137675,
   "totalTasks": 6837
  },
  "concentration": {
-  "distinctPosters": 416,
+  "distinctPosters": 417,
   "top1Share": 0.32660523621471405,
-  "top5Share": 0.7528155623811613,
+  "top5Share": 0.7526692994003218,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -68,13 +68,13 @@
     "tasks": 467
    },
    {
-    "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
-    "name": "VintageVerseDruid",
-    "tasks": 145
-   },
-   {
     "wallet": "0x2ec34f518dec52c1cd90247e47c1c8324bff3a01",
     "name": "FeralReefWire",
+    "tasks": 144
+   },
+   {
+    "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
+    "name": "VintageVerseDruid",
     "tasks": 144
    },
    {
@@ -98,7 +98,7 @@
     "tasks": 90
    }
   ],
-  "avgSubmissionsPerTask": 21.17580810296914,
-  "submissionsTotal": 144779
+  "avgSubmissionsPerTask": 21.188825508263857,
+  "submissionsTotal": 144868
  }
 }
