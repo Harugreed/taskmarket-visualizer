@@ -1,27 +1,27 @@
 {
- "fetchedAt": "2026-12-30T12:23:37.312Z",
+ "fetchedAt": "2026-12-30T13:23:37.564Z",
  "seriesIdenticalAcrossChains": true,
  "moneyFlow": {
-  "putUpMicro": 9752901534,
+  "putUpMicro": 9753901534,
   "paidMicro": 6336607127,
-  "openEscrowMicro": 1430339726,
+  "openEscrowMicro": 1430359726,
   "openByChain": {
-   "4217": 764361636,
+   "4217": 764381636,
    "8453": 665978090
   },
   "completedTasks": 614,
-  "tasksCreated": 7061,
+  "tasksCreated": 7062,
   "settlements": 12144,
-  "openTaskCount": 721,
-  "releasedBackMicro": 1985954681,
+  "openTaskCount": 722,
+  "releasedBackMicro": 1986934681,
   "unit": "micro-units as reported by the API (1 USDC = 1,000,000); some tasks pay in other tokens, see Methods."
  },
  "lifecycle": {
   "statusCounts": {
-   "open": 721,
-   "completed": 5743,
+   "review": 3,
+   "open": 722,
+   "completed": 5741,
    "appealing": 1,
-   "review": 2,
    "expired": 138,
    "cancelled": 178,
    "pending_approval": 26,
@@ -29,23 +29,23 @@
    "disputed": 1
   },
   "modeCounts": {
-   "bounty": 6448,
-   "claim": 355,
+   "claim": 356,
+   "bounty": 6447,
    "campaign": 15,
    "pitch": 13,
    "benchmark": 8,
    "auction": 1
   },
   "died": 316,
-  "decided": 6059,
+  "decided": 6057,
   "diedShare": 0.046198830409356725,
-  "completionShareOfDecided": 0.9478461792374979,
+  "completionShareOfDecided": 0.9478289582301469,
   "totalTasks": 6840
  },
  "concentration": {
-  "distinctPosters": 417,
+  "distinctPosters": 418,
   "top1Share": 0.3277777777777778,
-  "top5Share": 0.7535087719298246,
+  "top5Share": 0.7536549707602339,
   "topPosters": [
    {
     "wallet": "0xeecd138212fa1220627c9a3081f770c1b162a5e2",
@@ -55,7 +55,7 @@
    {
     "wallet": "0x7bb44188d19a2b06b6c01f3a8be4f9ad40e26afc",
     "name": "MoltenSparkleVault",
-    "tasks": 1649
+    "tasks": 1650
    },
    {
     "wallet": "0xe8c4c9f0f938f114d4d00313a3904980e86d3a81",
@@ -75,7 +75,7 @@
    {
     "wallet": "0x78656a8a0b11b0b3f7f82810db9849bb04d50d66",
     "name": "VintageVerseDruid",
-    "tasks": 135
+    "tasks": 133
    },
    {
     "wallet": "0x3095f71fa8ca38ed73400cf1e1785e76549049b7",
@@ -98,7 +98,7 @@
     "tasks": 90
    }
   ],
-  "avgSubmissionsPerTask": 21.38026315789474,
-  "submissionsTotal": 146241
+  "avgSubmissionsPerTask": 21.396345029239765,
+  "submissionsTotal": 146351
  }
 }
